@@ -2106,6 +2106,28 @@ html.no-anim .sg-burst{display:none !important;}
 /* this lesson's gate box: the three-piece art is 505x440, drawn at the reference's height */
 .phase-gate #phaseGateImg.pg-card{height:clamp(200px,30vh,290px) !important;width:auto !important;}
 </style>
+<style id="s03-cover-title">
+/* Cover: the painted title arrives WITH its words. The card shows the intro video's first frame with the title
+   painted out (cover_notitle); the title itself is a separate layer cut from the same frame (cover_title), so when
+   Play starts the video - whose first frame has the title - nothing jumps. */
+.sg-card::before{background:#55C5F6 url("assets/cover/cover_notitle.webp") center/cover no-repeat !important;}
+.sg-card:not(.intro-playing) #coverIntro{visibility:hidden;}
+.sg-cover-title{position:absolute;inset:0;border-radius:32px;overflow:hidden;pointer-events:none;}
+.sg-cover-title .w{position:absolute;inset:0;background:center/cover no-repeat;opacity:0;}
+.sg-cover-title .w1{background-image:url("assets/cover/cover_title_tuta.webp");transform-origin:35% 16%;}
+.sg-cover-title .w2{background-image:url("assets/cover/cover_title_gamla.webp");transform-origin:61% 16%;}
+.sg-cover-title .w.show{animation:sgTitleIn 1s cubic-bezier(.22,1,.36,1) both;}
+.sg-card.intro-playing .sg-cover-title{display:none;}
+@keyframes sgTitleIn{
+  0%  {opacity:0;transform:translateY(-22px) scale(.8);filter:blur(10px);clip-path:inset(0 100% 0 0);}
+  45% {opacity:1;filter:blur(0);}
+  70% {transform:translateY(4px) scale(1.04);clip-path:inset(0 0 0 0);}
+  100%{opacity:1;transform:none;filter:none;clip-path:inset(0 0 0 0);}
+}
+@media (prefers-reduced-motion:reduce){.sg-cover-title .w.show{animation:none;opacity:1;}}
+/* story pages: the mic stands to the RIGHT of the sentence (mirror of its old place on the left) */
+.stage.story-reading .ev-passage.big .reading-mic{left:auto !important;right:-115px !important;}
+</style>
 </head>
 <body class="is-start">
 <!-- BOOT LOADER (reference HI02H11): white splash with the ConveGenius mark; fades by itself, no tap -->
@@ -2159,6 +2181,7 @@ html.no-anim .sg-burst{display:none !important;}
   <!-- TAP-TO-START — uses provided title-screen art -->
   <div class="start-gate" id="startGate">
     <div class="sg-card">
+      <div class="sg-cover-title" id="sgCoverTitle" aria-hidden="true"><div class="w w1" id="sgTitleW1"></div><div class="w w2" id="sgTitleW2"></div></div>
       <video id="coverIntro" playsinline preload="auto" src="assets/cover/intro.mp4" aria-label="रिया गेंद पकड़ नहीं पाई और गमला टूट गया।"></video>
       <button type="button" id="coverSkip" hidden>आगे ›</button>
       <img class="sg-mascot" src="assets/UI/new_landing_swiftee_anim.webp" alt="Swiftee"
@@ -10947,7 +10970,11 @@ function boot() {
     _ac(); // unlock/resume WebAudio on the start gesture so the first clip never clips
     mountSlide(0);
   }
-  const landingOver = () => { speaking = false; clearTimeout(landWd); voDone = true; refresh(); };
+  const showTitleWord = (n) => { const w = $("sgTitleW" + n); if (w && !w.classList.contains("show")) w.classList.add("show"); };
+  const showCoverTitle = () => { showTitleWord(1); showTitleWord(2); };
+  // seconds into vo_landing where each word is spoken (measured from the clip): «टूटा» 7.48s, «गमला» 7.92s
+  const TITLE_CUES = [7.42, 7.86];
+  const landingOver = () => { speaking = false; clearTimeout(landWd); voDone = true; refresh(); showCoverTitle(); };
   const playLanding = () => {
     if ($("startGate").classList.contains("hidden") || speaking) return;
     speaking = true;
@@ -10960,6 +10987,15 @@ function boot() {
       else { speaking = false; refresh(); } // autoplay refused: wait for the child's first tap
     });
     const a = currentAudio;
+    if (a) {
+      const tick = () => {
+        if (gen !== landGen) return;
+        if (a.currentTime >= TITLE_CUES[0]) showTitleWord(1);
+        if (a.currentTime >= TITLE_CUES[1]) { showTitleWord(2); return; }
+        if (!a.ended) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }
     if (a) a.addEventListener("playing", () => {
       if (gen !== landGen) return;
       heard = true;
