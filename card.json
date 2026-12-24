@@ -1,0 +1,1073 @@
+{
+  "version": "0.1",
+  "skill_code": "HI03H04_L03_S03",
+  "lo_code": "HI03H04_L03",
+  "grade": "03",
+  "attribute": "H04",
+  "skill_type": "CORE",
+  "medium": "hi",
+  "title": {
+    "hi": "टूटा गमला",
+    "en": "The broken flower pot"
+  },
+  "subtitle_hi": "",
+  "theme": "sky",
+  "look": "sky",
+  "skill_description_hi": "2–3 पात्रों वाली एक सरल कहानी पढ़कर चिंतन (सोच-विचार) और कल्पना आधारित प्रश्नों के उत्तर देता है।",
+  "landing_audio": "vo_landing",
+  "landing_hero": {
+    "kind": "seesaw",
+    "img": "assets/UI/landing_katha.png"
+  },
+  "phase_transition_audio": {
+    "tutorial": "vo_pt_tutorial",
+    "guided": "vo_pt_guided",
+    "practice": "vo_pt_practice"
+  },
+  "phase_transition_title": {
+    "tutorial": "चलिए, शुरू करें!",
+    "guided": "चलिए, साथ में करें!",
+    "practice": "अब आपकी बारी!",
+    "independent": "अब आपकी बारी!"
+  },
+  "phase_distribution": {
+    "tutorial": 10,
+    "guided": 5,
+    "independent": 2
+  },
+  "scaffold_rules": {
+    "nudge_timeout_ms": {
+      "guided": 6000,
+      "practice": 8000
+    },
+    "idle_hint_ms": 9000,
+    "max_attempts": 3,
+    "hand_on_attempt": 3,
+    "reveal_on_attempt": 3,
+    "silent_after_reveal": true
+  },
+  "signals_expected": [
+    "slide_entered",
+    "slide_completed",
+    "katha_prashn",
+    "chitra_chuno",
+    "paheli_question_opened",
+    "paheli_piece_open",
+    "paheli_piece_moved",
+    "answer_wrong",
+    "hint_shown",
+    "idle_cue",
+    "phase_transition",
+    "lesson_completed"
+  ],
+  "_emoji_fallback": {
+    "scn_gm_01": "📖",
+    "scn_gm_pani": "📖",
+    "scn_gm_phenk": "📖",
+    "scn_gm_02": "📖",
+    "scn_gm_dar": "📖",
+    "scn_gm_03": "📖",
+    "scn_gm_sach": "📖",
+    "scn_gm_maafi": "📖",
+    "scn_gm_muskan": "📖",
+    "scn_gm_04": "📖",
+    "scn_gm_teen": "📖",
+    "face_khush": "🙂",
+    "face_ghabraya": "🙂",
+    "face_neend": "🙂"
+  },
+  "assets": {
+    "audio": {
+      "vo_cel_prompt": "assets/Audio/vo_cel_prompt.ogg",
+      "vo_g1_hint2": "assets/Audio/vo_g1_hint2.ogg",
+      "vo_g1_hint3": "assets/Audio/vo_g1_hint3.ogg",
+      "vo_g1_o1": "assets/Audio/vo_g1_o1.ogg",
+      "vo_g1_o2": "assets/Audio/vo_g1_o2.ogg",
+      "vo_g1_o3": "assets/Audio/vo_g1_o3.ogg",
+      "vo_g1_ok": "assets/Audio/vo_g1_ok.ogg",
+      "vo_g1_q": "assets/Audio/vo_g1_q.ogg",
+      "vo_g1b_hint2": "assets/Audio/vo_g1b_hint2.ogg",
+      "vo_g1b_hint3": "assets/Audio/vo_g1b_hint3.ogg",
+      "vo_g1b_more": "assets/Audio/vo_g1b_more.ogg",
+      "vo_g1b_ok": "assets/Audio/vo_g1b_ok.ogg",
+      "vo_g1b_q": "assets/Audio/vo_g1b_q.ogg",
+      "vo_g2_hint2": "assets/Audio/vo_g2_hint2.ogg",
+      "vo_g2_hint3": "assets/Audio/vo_g2_hint3.ogg",
+      "vo_g2_o1": "assets/Audio/vo_g2_o1.ogg",
+      "vo_g2_o2": "assets/Audio/vo_g2_o2.ogg",
+      "vo_g2_o3": "assets/Audio/vo_g2_o3.ogg",
+      "vo_g2_ok": "assets/Audio/vo_g2_ok.ogg",
+      "vo_g2_q": "assets/Audio/vo_g2_q.ogg",
+      "vo_g3_hint2": "assets/Audio/vo_g3_hint2.ogg",
+      "vo_g3_hint3": "assets/Audio/vo_g3_hint3.ogg",
+      "vo_g3_o1": "assets/Audio/vo_g3_o1.ogg",
+      "vo_g3_o2": "assets/Audio/vo_g3_o2.ogg",
+      "vo_g3_o3": "assets/Audio/vo_g3_o3.ogg",
+      "vo_g3_ok": "assets/Audio/vo_g3_ok.ogg",
+      "vo_g3_q": "assets/Audio/vo_g3_q.ogg",
+      "vo_g4_hint2": "assets/Audio/vo_g4_hint2.ogg",
+      "vo_g4_hint3": "assets/Audio/vo_g4_hint3.ogg",
+      "vo_g4_o1": "assets/Audio/vo_g4_o1.ogg",
+      "vo_g4_o2": "assets/Audio/vo_g4_o2.ogg",
+      "vo_g4_o3": "assets/Audio/vo_g4_o3.ogg",
+      "vo_g4_ok": "assets/Audio/vo_g4_ok.ogg",
+      "vo_g4_q": "assets/Audio/vo_g4_q.ogg",
+      "vo_hint1": "assets/Audio/vo_hint1.ogg",
+      "vo_kp_mic": "assets/Audio/vo_kp_mic.ogg",
+      "vo_landing": "assets/Audio/vo_landing.ogg",
+      "vo_p1_hint2": "assets/Audio/vo_p1_hint2.ogg",
+      "vo_p1_hint3": "assets/Audio/vo_p1_hint3.ogg",
+      "vo_p1_o1": "assets/Audio/vo_p1_o1.ogg",
+      "vo_p1_o2": "assets/Audio/vo_p1_o2.ogg",
+      "vo_p1_o3": "assets/Audio/vo_p1_o3.ogg",
+      "vo_p1_ok": "assets/Audio/vo_p1_ok.ogg",
+      "vo_p1_q": "assets/Audio/vo_p1_q.ogg",
+      "vo_p2_hint2": "assets/Audio/vo_p2_hint2.ogg",
+      "vo_p2_hint3": "assets/Audio/vo_p2_hint3.ogg",
+      "vo_p2_o1": "assets/Audio/vo_p2_o1.ogg",
+      "vo_p2_o2": "assets/Audio/vo_p2_o2.ogg",
+      "vo_p2_o3": "assets/Audio/vo_p2_o3.ogg",
+      "vo_p2_ok": "assets/Audio/vo_p2_ok.ogg",
+      "vo_p2_q": "assets/Audio/vo_p2_q.ogg",
+      "vo_p3_hint2": "assets/Audio/vo_p3_hint2.ogg",
+      "vo_p3_hint3": "assets/Audio/vo_p3_hint3.ogg",
+      "vo_p3_o1": "assets/Audio/vo_p3_o1.ogg",
+      "vo_p3_o2": "assets/Audio/vo_p3_o2.ogg",
+      "vo_p3_o3": "assets/Audio/vo_p3_o3.ogg",
+      "vo_p3_ok": "assets/Audio/vo_p3_ok.ogg",
+      "vo_p3_q": "assets/Audio/vo_p3_q.ogg",
+      "vo_p4_clue1": "assets/Audio/vo_p4_clue1.ogg",
+      "vo_p4_clue2": "assets/Audio/vo_p4_clue2.ogg",
+      "vo_p4_full": "assets/Audio/vo_p4_full.ogg",
+      "vo_p4_ok": "assets/Audio/vo_p4_ok.ogg",
+      "vo_p4_q": "assets/Audio/vo_p4_q.ogg",
+      "vo_p4_reveal1": "assets/Audio/vo_p4_reveal1.ogg",
+      "vo_p4_reveal2": "assets/Audio/vo_p4_reveal2.ogg",
+      "vo_p4_w1": "assets/Audio/vo_p4_w1.ogg",
+      "vo_p4_w2": "assets/Audio/vo_p4_w2.ogg",
+      "vo_p4_w3": "assets/Audio/vo_p4_w3.ogg",
+      "vo_p5_hint2": "assets/Audio/vo_p5_hint2.ogg",
+      "vo_p5_hint3": "assets/Audio/vo_p5_hint3.ogg",
+      "vo_p5_o1": "assets/Audio/vo_p5_o1.ogg",
+      "vo_p5_o2": "assets/Audio/vo_p5_o2.ogg",
+      "vo_p5_o3": "assets/Audio/vo_p5_o3.ogg",
+      "vo_p5_ok": "assets/Audio/vo_p5_ok.ogg",
+      "vo_p5_q": "assets/Audio/vo_p5_q.ogg",
+      "vo_p6_hint2": "assets/Audio/vo_p6_hint2.ogg",
+      "vo_p6_hint3": "assets/Audio/vo_p6_hint3.ogg",
+      "vo_p6_o1": "assets/Audio/vo_p6_o1.ogg",
+      "vo_p6_o2": "assets/Audio/vo_p6_o2.ogg",
+      "vo_p6_o3": "assets/Audio/vo_p6_o3.ogg",
+      "vo_p6_ok": "assets/Audio/vo_p6_ok.ogg",
+      "vo_p6_q": "assets/Audio/vo_p6_q.ogg",
+      "vo_pt_guided": "assets/Audio/vo_pt_guided.ogg",
+      "vo_pt_independent": "assets/Audio/vo_pt_independent.ogg",
+      "vo_pt_tutorial": "assets/Audio/vo_pt_tutorial.ogg",
+      "vo_pz_done": "assets/Audio/vo_pz_done.ogg",
+      "vo_pz_join": "assets/Audio/vo_pz_join.ogg",
+      "vo_pz_prompt": "assets/Audio/vo_pz_prompt.ogg",
+      "vo_t10_page": "assets/Audio/vo_t10_page.ogg",
+      "vo_t1_page": "assets/Audio/vo_t1_page.ogg",
+      "vo_t2_page": "assets/Audio/vo_t2_page.ogg",
+      "vo_t3_page": "assets/Audio/vo_t3_page.ogg",
+      "vo_t4_page": "assets/Audio/vo_t4_page.ogg",
+      "vo_t5_page": "assets/Audio/vo_t5_page.ogg",
+      "vo_t6_page": "assets/Audio/vo_t6_page.ogg",
+      "vo_t7_page": "assets/Audio/vo_t7_page.ogg",
+      "vo_t8_page": "assets/Audio/vo_t8_page.ogg",
+      "vo_t9_page": "assets/Audio/vo_t9_page.ogg",
+      "vo_try_again": "assets/Audio/vo_try_again.ogg",
+      "vo_pt_practice": "assets/Audio/vo_pt_practice.ogg",
+      "sfx_celebrate": "assets/Audio/sfx_celebrate.ogg",
+      "sfx_correct": "assets/Audio/sfx_correct.ogg",
+      "sfx_wrong": "assets/Audio/sfx_wrong.ogg",
+      "sfx_tap": "assets/Audio/sfx_tap.ogg",
+      "sfx_pop": "assets/Audio/sfx_pop.ogg"
+    },
+    "audio_text": {
+      "vo_kp_mic": "इस बटन पर टैप कीजिए और कहानी पढ़िए।",
+      "vo_t1_page": "रिया और अमन आँगन में गेंद खेल रहे थे। पास में एक सुंदर गमला रखा था।",
+      "vo_t2_page": "वह दादाजी का प्यारा गमला था। दादाजी रोज़ उसके पौधे को पानी देते थे।",
+      "vo_t3_page": "अमन ने गेंद ज़ोर से फेंकी। रिया उसे पकड़ नहीं पाई।",
+      "vo_t4_page": "गेंद सीधे गमले पर लगी। गमला टूट गया और मिट्टी बिखर गई।",
+      "vo_t5_page": "अमन घबरा गया। वह धीरे से बोला, “चलो, कहीं छिप जाते हैं।”",
+      "vo_t6_page": "रिया ने कहा, “नहीं अमन, हम दादाजी को सच बताएँगे।”",
+      "vo_t7_page": "दोनों दादाजी के पास गए। रिया ने उन्हें पूरी बात सच-सच बता दी।",
+      "vo_t8_page": "अमन ने सिर झुकाकर कहा, “दादाजी, मुझे माफ़ कर दीजिए।”",
+      "vo_t9_page": "दादाजी मुस्कुराए और बोले, “सच बोलने के लिए हिम्मत चाहिए। शाबाश!”",
+      "vo_t10_page": "फिर तीनों ने मिलकर नए गमले में पौधा लगाया।",
+      "vo_g1_q": "दादाजी को सच बताने की बात किसने कही थी? चित्र पर टैप करके बताइए।",
+      "vo_hint1": "फिर से कोशिश कीजिए। कहानी याद कीजिए।",
+      "vo_g1_hint2": "अमन छिपना चाहता था। तब उसे किसने रोका था?",
+      "vo_g1_hint3": "रिया ने कहा था कि हम सच बताएँगे। यह रिया है, इस पर टैप कीजिए।",
+      "vo_g1_ok": "शाबाश! सच बताने की बात रिया ने कही थी।",
+      "vo_g1_o1": "अमन।",
+      "vo_g1_o2": "दादाजी।",
+      "vo_g1_o3": "रिया।",
+      "vo_g1b_q": "गेंद से कौन-कौन खेल रहा था? सब पर टैप करके बताइए।",
+      "vo_g1b_hint2": "कहानी की शुरुआत याद कीजिए। गेंद किसने फेंकी थी और उसे कौन पकड़ रहा था?",
+      "vo_g1b_hint3": "अमन और रिया गेंद से खेल रहे थे। चमकते हुए चित्र पर टैप कीजिए।",
+      "vo_g1b_more": "सही! और कौन खेल रहा था?",
+      "vo_g1b_ok": "शाबाश! अमन और रिया गेंद से खेल रहे थे।",
+      "vo_g2_o1": "उसे नींद आ रही थी।",
+      "vo_g2_o2": "उसे डाँट का डर था।",
+      "vo_g2_o3": "वह नया खेल खेल रहा था।",
+      "vo_g2_q": "गमला टूटने पर अमन छिपना क्यों चाहता था?",
+      "vo_g2_hint2": "गमला टूटते ही अमन घबरा गया था। सोचिए, उसे किस बात की चिंता थी?",
+      "vo_g2_hint3": "अमन को डाँट का डर था। यह सही उत्तर है, इस पर टैप कीजिए।",
+      "vo_g2_ok": "शाबाश! अमन को डाँट का डर था, इसलिए वह छिपना चाहता था।",
+      "vo_g3_o1": "हाँ, क्योंकि उसने सच बताया।",
+      "vo_g3_o2": "हाँ, क्योंकि रिया ने गमला तोड़ा था।",
+      "vo_g3_o3": "नहीं, क्योंकि गमला पहले से टूटा था।",
+      "vo_g3_q": "क्या रिया ने सही किया? कारण भी चुनिए।",
+      "vo_g3_hint2": "याद कीजिए, गमला किसकी फेंकी हुई गेंद से टूटा था। फिर रिया ने दादाजी के पास जाकर क्या किया?",
+      "vo_g3_hint3": "रिया ने सही किया, क्योंकि उसने सच बताया। यह सही उत्तर है, इस पर टैप कीजिए।",
+      "vo_g3_ok": "वाह! आपने अपनी राय के साथ सही कारण भी चुना।",
+      "vo_g4_o1": "गमला अपने आप जुड़ जाता।",
+      "vo_g4_o2": "दादाजी उन्हें शाबाशी देते।",
+      "vo_g4_o3": "दादाजी को सच पता न चलता।",
+      "vo_g4_q": "अगर दोनों छिप जाते, तो क्या हो सकता था?",
+      "vo_g4_hint2": "कहानी में दोनों नहीं छिपे थे। कल्पना कीजिए, वे छिप जाते, तो दादाजी को पूरी बात कौन बताता?",
+      "vo_g4_hint3": "दादाजी को सच पता न चलता। यह सही उत्तर है, इस पर टैप कीजिए।",
+      "vo_g4_ok": "बहुत बढ़िया! दोनों छिप जाते, तो दादाजी को सच पता न चलता।",
+      "vo_pz_prompt": "प्रश्नों के उत्तर देकर चित्र पूरा कीजिए। प्रश्नचिह्न पर टैप कीजिए।",
+      "vo_pz_done": "शाबाश! आपने सही चित्र बना लिया।",
+      "vo_pz_join": "वाह! सारे टुकड़े खुल गए। अब टुकड़ों को खिसकाकर चित्र पूरा कीजिए।",
+      "vo_p1_o1": "खुश।",
+      "vo_p1_o2": "घबराया हुआ।",
+      "vo_p1_o3": "नींद में।",
+      "vo_p1_q": "गमला टूटने पर अमन को कैसा लगा होगा?",
+      "vo_p1_hint2": "अमन छिपना चाहता था। सोचिए, हम कब छिपना चाहते हैं?",
+      "vo_p1_hint3": "अमन घबराया हुआ था। यह सही उत्तर है, इस पर टैप कीजिए।",
+      "vo_p1_ok": "शाबाश! गमला टूटने पर अमन घबरा गया होगा।",
+      "vo_p2_o1": "उन्हें गमला पसंद नहीं था।",
+      "vo_p2_o2": "उन्होंने टूटा गमला देखा ही नहीं।",
+      "vo_p2_o3": "बच्चों ने उन्हें सच बता दिया था।",
+      "vo_p2_q": "दादाजी ने बच्चों को क्यों नहीं डाँटा?",
+      "vo_p2_hint2": "दादाजी ने कहा था कि सच बोलने के लिए हिम्मत चाहिए। सोचिए, उन्हें क्या अच्छा लगा?",
+      "vo_p2_hint3": "बच्चों ने उन्हें सच बता दिया था। यह सही उत्तर है, इस पर टैप कीजिए।",
+      "vo_p2_ok": "वाह! बच्चों ने सच बताया, इसलिए दादाजी ने नहीं डाँटा।",
+      "vo_p3_o1": "गलती मानकर माफ़ी माँगते।",
+      "vo_p3_o2": "गलती रिया पर डालते।",
+      "vo_p3_o3": "चुपचाप घर चले जाते।",
+      "vo_p3_q": "आप अमन की जगह होते, तो आप क्या करते?",
+      "vo_p3_hint2": "सोचिए, कौन-सा काम करने से दादाजी का भरोसा बना रहेगा?",
+      "vo_p3_hint3": "गलती मानकर माफ़ी माँगते। यह सही उत्तर है, इस पर टैप कीजिए।",
+      "vo_p3_ok": "शाबाश! गलती मानना और माफ़ी माँगना हिम्मत का काम है।",
+      "vo_p4_q": "सही शब्द चुनकर वाक्य पूरा कीजिए।",
+      "vo_p4_ok": "बहुत बढ़िया! अमन ने गेंद ज़ोर से फेंकी, इसलिए गमला टूट गया।",
+      "vo_p4_full": "अमन ने गेंद ज़ोर से फेंकी, इसलिए गमला टूट गया।",
+      "vo_p4_clue1": "सोचिए, अमन ने गेंद के साथ क्या किया था?",
+      "vo_p4_clue2": "सोचिए, गेंद लगने से गमले का क्या हुआ?",
+      "vo_p4_reveal1": "यहाँ फेंकी शब्द आएगा। इसे खाली जगह में डालिए।",
+      "vo_p4_reveal2": "यहाँ टूट शब्द आएगा। इसे खाली जगह में डालिए।",
+      "vo_p4_w1": "टूट।",
+      "vo_p4_w2": "छिप।",
+      "vo_p4_w3": "फेंकी।",
+      "vo_p5_o1": "मिट्टी आँगन में बिखर जाती।",
+      "vo_p5_o2": "गमला टूटने से बच जाता।",
+      "vo_p5_o3": "दादाजी नया गमला लाते।",
+      "vo_p5_q": "अगर गेंद पेड़ में अटक जाती, तो क्या हो सकता था?",
+      "vo_p5_hint2": "कल्पना कीजिए, गेंद पेड़ में ही रह जाती। तब क्या वह गमले पर लगती?",
+      "vo_p5_hint3": "गमला टूटने से बच जाता। यह सही उत्तर है, इस पर टैप कीजिए।",
+      "vo_p5_ok": "वाह! गेंद पेड़ में अटक जाती, तो गमला बच जाता।",
+      "vo_p6_o1": "गलती हो जाए, तो छिप जाएँ।",
+      "vo_p6_o2": "आँगन में कभी न खेलें।",
+      "vo_p6_o3": "गलती हो जाए, तो सच बता दें।",
+      "vo_p6_q": "इस कहानी से हमें क्या सीख मिलती है?",
+      "vo_p6_hint2": "याद कीजिए, रिया ने क्या किया और दादाजी ने शाबाश क्यों कहा?",
+      "vo_p6_hint3": "गलती हो जाए, तो सच बता दें। यह सही उत्तर है, इस पर टैप कीजिए।",
+      "vo_p6_ok": "शाबाश! गलती हो जाए, तो हमें सच बता देना चाहिए।",
+      "vo_cel_prompt": "बहुत बढ़िया, दोस्त! आपने कहानी पढ़ी, सोचा और कल्पना भी की।",
+      "vo_landing": "नमस्ते दोस्त! मैं हूँ स्विफ्टी। आज हम एक कहानी पढ़ेंगे, टूटा गमला।",
+      "vo_try_again": "एक बार फिर सुनिए।",
+      "vo_pt_tutorial": "ध्यान से देखिए और मेरे साथ पढ़िए। चलिए, शुरू करें!",
+      "vo_pt_guided": "आपने कहानी पढ़ ली। अब हम मिलकर प्रश्नों के उत्तर देंगे। चलिए, साथ में करें!",
+      "vo_pt_independent": "वाह! अब आपकी बारी!"
+    },
+    "image": {
+      "face_ghabraya": "assets/Images/face_ghabraya.png",
+      "face_khush": "assets/Images/face_khush.png",
+      "face_neend": "assets/Images/face_neend.png",
+      "scn_gm_01": "assets/Images/scn_gm_01.png",
+      "scn_gm_02": "assets/Images/scn_gm_02.png",
+      "scn_gm_03": "assets/Images/scn_gm_03.png",
+      "scn_gm_04": "assets/Images/scn_gm_04.png",
+      "scn_gm_dar": "assets/Images/scn_gm_dar.png",
+      "scn_gm_maafi": "assets/Images/scn_gm_maafi.png",
+      "scn_gm_muskan": "assets/Images/scn_gm_muskan.png",
+      "scn_gm_pani": "assets/Images/scn_gm_pani.png",
+      "scn_gm_phenk": "assets/Images/scn_gm_phenk.png",
+      "scn_gm_sach": "assets/Images/scn_gm_sach.png",
+      "scn_gm_teen": "assets/Images/scn_gm_teen.png"
+    },
+    "audio_ext": "ogg",
+    "img_ext": "png"
+  },
+  "slides": [
+    {
+      "id": "T1",
+      "phase": "tutorial",
+      "eis": "iconic",
+      "type": "KATHA_PADHO",
+      "prompt_hi": "आइए कहानी पढ़ें।",
+      "audio": {
+        "prompt": "vo_kp_mic",
+        "narration": "vo_t1_page"
+      },
+      "data": {
+        "image_id": "scn_gm_01",
+        "text": "रिया और अमन आँगन में गेंद खेल रहे थे। पास में एक सुंदर गमला रखा था।",
+        "dur": 7.7,
+        "page": 1,
+        "pages": 10
+      }
+    },
+    {
+      "id": "T2",
+      "phase": "tutorial",
+      "eis": "iconic",
+      "type": "KATHA_PADHO",
+      "prompt_hi": "आइए कहानी पढ़ें।",
+      "audio": {
+        "prompt": "vo_kp_mic",
+        "narration": "vo_t2_page"
+      },
+      "data": {
+        "image_id": "scn_gm_pani",
+        "text": "वह दादाजी का प्यारा गमला था। दादाजी रोज़ उसके पौधे को पानी देते थे।",
+        "dur": 8.11,
+        "page": 2,
+        "pages": 10
+      }
+    },
+    {
+      "id": "T3",
+      "phase": "tutorial",
+      "eis": "iconic",
+      "type": "KATHA_PADHO",
+      "prompt_hi": "आइए कहानी पढ़ें।",
+      "audio": {
+        "prompt": "vo_kp_mic",
+        "narration": "vo_t3_page"
+      },
+      "data": {
+        "image_id": "scn_gm_phenk",
+        "text": "अमन ने गेंद ज़ोर से फेंकी। रिया उसे पकड़ नहीं पाई।",
+        "dur": 6.36,
+        "page": 3,
+        "pages": 10
+      }
+    },
+    {
+      "id": "T4",
+      "phase": "tutorial",
+      "eis": "iconic",
+      "type": "KATHA_PADHO",
+      "prompt_hi": "आइए कहानी पढ़ें।",
+      "audio": {
+        "prompt": "vo_kp_mic",
+        "narration": "vo_t4_page"
+      },
+      "data": {
+        "image_id": "scn_gm_02",
+        "text": "गेंद सीधे गमले पर लगी। गमला टूट गया और मिट्टी बिखर गई।",
+        "dur": 7.22,
+        "page": 4,
+        "pages": 10
+      }
+    },
+    {
+      "id": "T5",
+      "phase": "tutorial",
+      "eis": "iconic",
+      "type": "KATHA_PADHO",
+      "prompt_hi": "आइए कहानी पढ़ें।",
+      "audio": {
+        "prompt": "vo_kp_mic",
+        "narration": "vo_t5_page"
+      },
+      "data": {
+        "image_id": "scn_gm_dar",
+        "text": "अमन घबरा गया। वह धीरे से बोला, “चलो, कहीं छिप जाते हैं।”",
+        "dur": 7.42,
+        "page": 5,
+        "pages": 10
+      }
+    },
+    {
+      "id": "T6",
+      "phase": "tutorial",
+      "eis": "iconic",
+      "type": "KATHA_PADHO",
+      "prompt_hi": "आइए कहानी पढ़ें।",
+      "audio": {
+        "prompt": "vo_kp_mic",
+        "narration": "vo_t6_page"
+      },
+      "data": {
+        "image_id": "scn_gm_03",
+        "text": "रिया ने कहा, “नहीं अमन, हम दादाजी को सच बताएँगे।”",
+        "dur": 5.78,
+        "page": 6,
+        "pages": 10
+      }
+    },
+    {
+      "id": "T7",
+      "phase": "tutorial",
+      "eis": "iconic",
+      "type": "KATHA_PADHO",
+      "prompt_hi": "आइए कहानी पढ़ें।",
+      "audio": {
+        "prompt": "vo_kp_mic",
+        "narration": "vo_t7_page"
+      },
+      "data": {
+        "image_id": "scn_gm_sach",
+        "text": "दोनों दादाजी के पास गए। रिया ने उन्हें पूरी बात सच-सच बता दी।",
+        "dur": 7.3,
+        "page": 7,
+        "pages": 10
+      }
+    },
+    {
+      "id": "T8",
+      "phase": "tutorial",
+      "eis": "iconic",
+      "type": "KATHA_PADHO",
+      "prompt_hi": "आइए कहानी पढ़ें।",
+      "audio": {
+        "prompt": "vo_kp_mic",
+        "narration": "vo_t8_page"
+      },
+      "data": {
+        "image_id": "scn_gm_maafi",
+        "text": "अमन ने सिर झुकाकर कहा, “दादाजी, मुझे माफ़ कर दीजिए।”",
+        "dur": 6.1,
+        "page": 8,
+        "pages": 10
+      }
+    },
+    {
+      "id": "T9",
+      "phase": "tutorial",
+      "eis": "iconic",
+      "type": "KATHA_PADHO",
+      "prompt_hi": "आइए कहानी पढ़ें।",
+      "audio": {
+        "prompt": "vo_kp_mic",
+        "narration": "vo_t9_page"
+      },
+      "data": {
+        "image_id": "scn_gm_muskan",
+        "text": "दादाजी मुस्कुराए और बोले, “सच बोलने के लिए हिम्मत चाहिए। शाबाश!”",
+        "dur": 8.04,
+        "page": 9,
+        "pages": 10
+      }
+    },
+    {
+      "id": "T10",
+      "phase": "tutorial",
+      "eis": "iconic",
+      "type": "KATHA_PADHO",
+      "prompt_hi": "आइए कहानी पढ़ें।",
+      "audio": {
+        "prompt": "vo_kp_mic",
+        "narration": "vo_t10_page"
+      },
+      "data": {
+        "image_id": "scn_gm_04",
+        "text": "फिर तीनों ने मिलकर नए गमले में पौधा लगाया।",
+        "dur": 4.56,
+        "page": 10,
+        "pages": 10
+      }
+    },
+    {
+      "id": "G1",
+      "phase": "guided",
+      "eis": "iconic",
+      "type": "CHITRA_CHUNO",
+      "prompt_hi": "दादाजी को सच बताने की बात किसने कही थी?",
+      "audio": {
+        "prompt": "vo_g1_q",
+        "hint1": "vo_hint1",
+        "hint2": "vo_g1_hint2",
+        "hint3": "vo_g1_hint3",
+        "correct": "vo_g1_ok"
+      },
+      "data": {
+        "image_id": "scn_gm_teen",
+        "hint3_hand": true,
+        "spots": [
+          {
+            "text": "अमन",
+            "audio": "vo_g1_o1",
+            "box": [
+              11,
+              27,
+              22,
+              70
+            ]
+          },
+          {
+            "text": "दादाजी",
+            "audio": "vo_g1_o2",
+            "box": [
+              38,
+              16,
+              24,
+              81
+            ]
+          },
+          {
+            "text": "रिया",
+            "audio": "vo_g1_o3",
+            "ok": true,
+            "box": [
+              67,
+              27,
+              22,
+              70
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "G1B",
+      "phase": "guided",
+      "eis": "iconic",
+      "type": "CHITRA_CHUNO",
+      "prompt_hi": "गेंद से कौन-कौन खेल रहा था?",
+      "audio": {
+        "prompt": "vo_g1b_q",
+        "hint1": "vo_hint1",
+        "hint2": "vo_g1b_hint2",
+        "hint3": "vo_g1b_hint3",
+        "more": "vo_g1b_more",
+        "correct": "vo_g1b_ok"
+      },
+      "data": {
+        "image_id": "scn_gm_teen",
+        "hint3_hand": true,
+        "spots": [
+          {
+            "text": "अमन",
+            "audio": "vo_g1_o1",
+            "ok": true,
+            "box": [
+              11,
+              27,
+              22,
+              70
+            ]
+          },
+          {
+            "text": "दादाजी",
+            "audio": "vo_g1_o2",
+            "box": [
+              38,
+              16,
+              24,
+              81
+            ]
+          },
+          {
+            "text": "रिया",
+            "audio": "vo_g1_o3",
+            "ok": true,
+            "box": [
+              67,
+              27,
+              22,
+              70
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "G2",
+      "phase": "guided",
+      "eis": "iconic",
+      "type": "KATHA_PRASHN",
+      "prompt_hi": "गमला टूटने पर अमन छिपना क्यों चाहता था?",
+      "audio": {
+        "prompt": "vo_g2_q",
+        "hint1": "vo_hint1",
+        "hint2": "vo_g2_hint2",
+        "hint3": "vo_g2_hint3",
+        "correct": "vo_g2_ok"
+      },
+      "data": {
+        "kind": "chintan",
+        "options": [
+          {
+            "text": "उसे नींद आ रही थी",
+            "audio": "vo_g2_o1"
+          },
+          {
+            "text": "उसे डाँट का डर था",
+            "audio": "vo_g2_o2",
+            "ok": true
+          },
+          {
+            "text": "वह नया खेल खेल रहा था",
+            "audio": "vo_g2_o3"
+          }
+        ],
+        "hint3_hand": true,
+        "image_id": "scn_gm_dar"
+      }
+    },
+    {
+      "id": "G3",
+      "phase": "guided",
+      "eis": "iconic",
+      "type": "KATHA_PRASHN",
+      "prompt_hi": "क्या रिया ने सही किया? कारण भी चुनिए।",
+      "audio": {
+        "prompt": "vo_g3_q",
+        "hint1": "vo_hint1",
+        "hint2": "vo_g3_hint2",
+        "hint3": "vo_g3_hint3",
+        "correct": "vo_g3_ok"
+      },
+      "data": {
+        "kind": "chintan",
+        "options": [
+          {
+            "text": "हाँ, क्योंकि उसने सच बताया",
+            "audio": "vo_g3_o1",
+            "ok": true
+          },
+          {
+            "text": "हाँ, क्योंकि रिया ने गमला तोड़ा था",
+            "audio": "vo_g3_o2"
+          },
+          {
+            "text": "नहीं, क्योंकि गमला पहले से टूटा था",
+            "audio": "vo_g3_o3"
+          }
+        ],
+        "hint3_hand": true,
+        "image_id": "scn_gm_sach"
+      }
+    },
+    {
+      "id": "G4",
+      "phase": "guided",
+      "eis": "iconic",
+      "type": "KATHA_PRASHN",
+      "prompt_hi": "अगर दोनों छिप जाते, तो क्या हो सकता था?",
+      "audio": {
+        "prompt": "vo_g4_q",
+        "hint1": "vo_hint1",
+        "hint2": "vo_g4_hint2",
+        "hint3": "vo_g4_hint3",
+        "correct": "vo_g4_ok"
+      },
+      "data": {
+        "kind": "kalpana",
+        "options": [
+          {
+            "text": "गमला अपने आप जुड़ जाता",
+            "audio": "vo_g4_o1"
+          },
+          {
+            "text": "दादाजी उन्हें शाबाशी देते",
+            "audio": "vo_g4_o2"
+          },
+          {
+            "text": "दादाजी को सच पता न चलता",
+            "audio": "vo_g4_o3",
+            "ok": true
+          }
+        ],
+        "hint3_hand": true,
+        "image_id": "scn_gm_03"
+      }
+    },
+    {
+      "id": "PAHELI",
+      "phase": "independent",
+      "eis": "enactive",
+      "type": "CHITRA_PAHELI",
+      "prompt_hi": "प्रश्नों के उत्तर देकर चित्र पूरा कीजिए।",
+      "audio": {
+        "prompt": "vo_pz_prompt",
+        "correct": "vo_pz_done"
+      },
+      "data": {
+        "image_id": "scn_gm_04",
+        "scramble": [
+          1,
+          2,
+          0,
+          5,
+          3,
+          4
+        ],
+        "hint3_hand": false,
+        "join_hi": "टुकड़ों को खिसकाकर चित्र पूरा कीजिए।",
+        "join_audio": "vo_pz_join",
+        "end_hi": "चित्र पूरा हो गया!",
+        "questions": [
+          {
+            "id": "P1",
+            "phase": "independent",
+            "eis": "iconic",
+            "type": "KATHA_PRASHN",
+            "prompt_hi": "गमला टूटने पर अमन को कैसा लगा होगा?",
+            "audio": {
+              "prompt": "vo_p1_q",
+              "hint1": "vo_hint1",
+              "hint2": "vo_p1_hint2",
+              "hint3": "vo_p1_hint3",
+              "correct": "vo_p1_ok"
+            },
+            "data": {
+              "kind": "chintan",
+              "options": [
+                {
+                  "text": "खुश",
+                  "audio": "vo_p1_o1",
+                  "img": "face_khush"
+                },
+                {
+                  "text": "घबराया हुआ",
+                  "audio": "vo_p1_o2",
+                  "img": "face_ghabraya",
+                  "ok": true
+                },
+                {
+                  "text": "नींद में",
+                  "audio": "vo_p1_o3",
+                  "img": "face_neend"
+                }
+              ],
+              "hint3_hand": false
+            }
+          },
+          {
+            "id": "P2",
+            "phase": "independent",
+            "eis": "iconic",
+            "type": "KATHA_PRASHN",
+            "prompt_hi": "दादाजी ने बच्चों को क्यों नहीं डाँटा?",
+            "audio": {
+              "prompt": "vo_p2_q",
+              "hint1": "vo_hint1",
+              "hint2": "vo_p2_hint2",
+              "hint3": "vo_p2_hint3",
+              "correct": "vo_p2_ok"
+            },
+            "data": {
+              "kind": "chintan",
+              "options": [
+                {
+                  "text": "उन्हें गमला पसंद नहीं था",
+                  "audio": "vo_p2_o1"
+                },
+                {
+                  "text": "उन्होंने टूटा गमला देखा ही नहीं",
+                  "audio": "vo_p2_o2"
+                },
+                {
+                  "text": "बच्चों ने उन्हें सच बता दिया था",
+                  "audio": "vo_p2_o3",
+                  "ok": true
+                }
+              ],
+              "hint3_hand": false,
+              "head_hi": "सही उत्तर चुनिए!"
+            }
+          },
+          {
+            "id": "P3",
+            "phase": "independent",
+            "eis": "iconic",
+            "type": "KATHA_PRASHN",
+            "prompt_hi": "आप अमन की जगह होते, तो आप क्या करते?",
+            "audio": {
+              "prompt": "vo_p3_q",
+              "hint1": "vo_hint1",
+              "hint2": "vo_p3_hint2",
+              "hint3": "vo_p3_hint3",
+              "correct": "vo_p3_ok"
+            },
+            "data": {
+              "kind": "chintan",
+              "options": [
+                {
+                  "text": "गलती मानकर माफ़ी माँगते",
+                  "audio": "vo_p3_o1",
+                  "ok": true
+                },
+                {
+                  "text": "गलती रिया पर डालते",
+                  "audio": "vo_p3_o2"
+                },
+                {
+                  "text": "चुपचाप घर चले जाते",
+                  "audio": "vo_p3_o3"
+                }
+              ],
+              "hint3_hand": false
+            }
+          },
+          {
+            "id": "P4",
+            "phase": "independent",
+            "eis": "symbolic",
+            "type": "KATHA_PRASHN",
+            "prompt_hi": "सही शब्द चुनकर वाक्य पूरा कीजिए।",
+            "audio": {
+              "prompt": "vo_p4_q",
+              "hint1": "vo_hint1",
+              "correct": "vo_p4_ok"
+            },
+            "data": {
+              "kind": "vakya",
+              "hint3_hand": false,
+              "parts": [
+                "अमन ने गेंद ज़ोर से ",
+                ", इसलिए गमला ",
+                " गया।"
+              ],
+              "answers": [
+                "फेंकी",
+                "टूट"
+              ],
+              "full": "vo_p4_full",
+              "clues": [
+                "vo_p4_clue1",
+                "vo_p4_clue2"
+              ],
+              "reveals": [
+                "vo_p4_reveal1",
+                "vo_p4_reveal2"
+              ],
+              "options": [
+                {
+                  "text": "टूट",
+                  "audio": "vo_p4_w1"
+                },
+                {
+                  "text": "छिप",
+                  "audio": "vo_p4_w2"
+                },
+                {
+                  "text": "फेंकी",
+                  "audio": "vo_p4_w3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "P5",
+            "phase": "independent",
+            "eis": "iconic",
+            "type": "KATHA_PRASHN",
+            "prompt_hi": "अगर गेंद पेड़ में अटक जाती, तो क्या हो सकता था?",
+            "audio": {
+              "prompt": "vo_p5_q",
+              "hint1": "vo_hint1",
+              "hint2": "vo_p5_hint2",
+              "hint3": "vo_p5_hint3",
+              "correct": "vo_p5_ok"
+            },
+            "data": {
+              "kind": "kalpana",
+              "options": [
+                {
+                  "text": "मिट्टी आँगन में बिखर जाती",
+                  "audio": "vo_p5_o1"
+                },
+                {
+                  "text": "गमला टूटने से बच जाता",
+                  "audio": "vo_p5_o2",
+                  "ok": true
+                },
+                {
+                  "text": "दादाजी नया गमला लाते",
+                  "audio": "vo_p5_o3"
+                }
+              ],
+              "hint3_hand": false
+            }
+          },
+          {
+            "id": "P6",
+            "phase": "independent",
+            "eis": "iconic",
+            "type": "KATHA_PRASHN",
+            "prompt_hi": "इस कहानी से हमें क्या सीख मिलती है?",
+            "audio": {
+              "prompt": "vo_p6_q",
+              "hint1": "vo_hint1",
+              "hint2": "vo_p6_hint2",
+              "hint3": "vo_p6_hint3",
+              "correct": "vo_p6_ok"
+            },
+            "data": {
+              "kind": "chintan",
+              "options": [
+                {
+                  "text": "गलती हो जाए, तो छिप जाएँ",
+                  "audio": "vo_p6_o1"
+                },
+                {
+                  "text": "आँगन में कभी न खेलें",
+                  "audio": "vo_p6_o2"
+                },
+                {
+                  "text": "गलती हो जाए, तो सच बता दें",
+                  "audio": "vo_p6_o3",
+                  "ok": true
+                }
+              ],
+              "hint3_hand": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "CEL",
+      "phase": "independent",
+      "eis": "iconic",
+      "type": "CELEBRATION",
+      "prompt_hi": "बहुत बढ़िया, दोस्त! आपने कहानी पढ़ी, सोचा और कल्पना भी की।",
+      "audio": {
+        "prompt": "vo_cel_prompt"
+      },
+      "data": {}
+    }
+  ],
+  "audio_ver": {
+    "sfx_celebrate": "a6ac83e4",
+    "sfx_correct": "18d3f52e",
+    "sfx_pop": "53f6af8c",
+    "sfx_tap": "1c43ab47",
+    "sfx_wrong": "18a6c659",
+    "vo_cel_prompt": "29174fac",
+    "vo_g1_hint2": "4ceaf7d7",
+    "vo_g1_hint3": "974faba6",
+    "vo_g1_o1": "77794a11",
+    "vo_g1_o2": "4b6f25de",
+    "vo_g1_o3": "4b12626d",
+    "vo_g1_ok": "8e0d739d",
+    "vo_g1_q": "3959952b",
+    "vo_g1b_hint2": "0f4903a9",
+    "vo_g1b_hint3": "ee86560d",
+    "vo_g1b_more": "6c91f16f",
+    "vo_g1b_ok": "ebccc690",
+    "vo_g1b_q": "fe74b053",
+    "vo_g2_hint2": "51b6df45",
+    "vo_g2_hint3": "1ad30907",
+    "vo_g2_o1": "a218990e",
+    "vo_g2_o2": "5bc43dd5",
+    "vo_g2_o3": "08f1b5b5",
+    "vo_g2_ok": "ec1c6bc0",
+    "vo_g2_q": "1ca645b9",
+    "vo_g3_hint2": "777a76ba",
+    "vo_g3_hint3": "863edbb9",
+    "vo_g3_o1": "a4466906",
+    "vo_g3_o2": "b075e09f",
+    "vo_g3_o3": "3a396a22",
+    "vo_g3_ok": "80fb54a6",
+    "vo_g3_q": "6b5cc811",
+    "vo_g4_hint2": "68583e7f",
+    "vo_g4_hint3": "5f3de02a",
+    "vo_g4_o1": "eb3b66ea",
+    "vo_g4_o2": "04e8571c",
+    "vo_g4_o3": "846b96e9",
+    "vo_g4_ok": "2a93962c",
+    "vo_g4_q": "42f95f03",
+    "vo_hint1": "2474c1bb",
+    "vo_kp_mic": "73d6234e",
+    "vo_landing": "950f43f6",
+    "vo_p1_hint2": "12ef91fe",
+    "vo_p1_hint3": "7509c4b7",
+    "vo_p1_o1": "3c909ec9",
+    "vo_p1_o2": "eacdba88",
+    "vo_p1_o3": "11354894",
+    "vo_p1_ok": "a602ec48",
+    "vo_p1_q": "15d4d4a2",
+    "vo_p2_hint2": "71150ef6",
+    "vo_p2_hint3": "8683959b",
+    "vo_p2_o1": "9a4d4fa9",
+    "vo_p2_o2": "4e96af1c",
+    "vo_p2_o3": "ac281026",
+    "vo_p2_ok": "c70c0274",
+    "vo_p2_q": "8b6fd5d1",
+    "vo_p3_hint2": "010f6d01",
+    "vo_p3_hint3": "71d7da0f",
+    "vo_p3_o1": "c6964b5a",
+    "vo_p3_o2": "db094206",
+    "vo_p3_o3": "be07320a",
+    "vo_p3_ok": "52337dcf",
+    "vo_p3_q": "e30420c9",
+    "vo_p4_clue1": "9d6f13a9",
+    "vo_p4_clue2": "79747d16",
+    "vo_p4_full": "c14c7303",
+    "vo_p4_ok": "b2584792",
+    "vo_p4_q": "32e54a4b",
+    "vo_p4_reveal1": "fc8ad6c1",
+    "vo_p4_reveal2": "5e34d1e9",
+    "vo_p4_w1": "a4c85748",
+    "vo_p4_w2": "8a990687",
+    "vo_p4_w3": "a3db1a6b",
+    "vo_p5_hint2": "03bf03e9",
+    "vo_p5_hint3": "d762c3c1",
+    "vo_p5_o1": "23b06a90",
+    "vo_p5_o2": "ed5114c4",
+    "vo_p5_o3": "19897927",
+    "vo_p5_ok": "09bd823b",
+    "vo_p5_q": "e2472191",
+    "vo_p6_hint2": "3cfdec4a",
+    "vo_p6_hint3": "eb9965e1",
+    "vo_p6_o1": "1a15769a",
+    "vo_p6_o2": "ea509974",
+    "vo_p6_o3": "938890c1",
+    "vo_p6_ok": "dc5eee59",
+    "vo_p6_q": "e93fad7d",
+    "vo_pt_guided": "f772dc83",
+    "vo_pt_independent": "0ac28633",
+    "vo_pt_tutorial": "1d0c8a75",
+    "vo_pz_done": "e1ea0750",
+    "vo_pz_join": "af3f069f",
+    "vo_pz_prompt": "ddd28d5c",
+    "vo_t10_page": "6dfd1950",
+    "vo_t1_page": "27a97514",
+    "vo_t2_page": "ae1eeaa8",
+    "vo_t3_page": "5dc7738e",
+    "vo_t4_page": "085f9abd",
+    "vo_t5_page": "e1a6100c",
+    "vo_t6_page": "2700a72b",
+    "vo_t7_page": "84e050bd",
+    "vo_t8_page": "a5758020",
+    "vo_t9_page": "d0906f1b",
+    "vo_try_again": "8d8d457a"
+  },
+  "image_ver": {
+    "face_ghabraya": "595d8de2",
+    "face_khush": "2e73f9fc",
+    "face_neend": "093d5758",
+    "scn_gm_01": "305fbd56",
+    "scn_gm_02": "9c8523c9",
+    "scn_gm_03": "788db750",
+    "scn_gm_04": "c047490e",
+    "scn_gm_dar": "9a442803",
+    "scn_gm_maafi": "74313b64",
+    "scn_gm_muskan": "f2e6c88f",
+    "scn_gm_pani": "072b0921",
+    "scn_gm_phenk": "be057a48",
+    "scn_gm_sach": "2e2a21aa",
+    "scn_gm_teen": "19afe90d"
+  }
+}
