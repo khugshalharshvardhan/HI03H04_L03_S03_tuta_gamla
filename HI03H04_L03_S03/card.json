@@ -52,7 +52,8 @@
     "puzzle_full": "🧩",
     "face_khush": "😄",
     "face_ghabraya": "😰",
-    "face_neend": "😴"
+    "face_neend": "😴",
+    "scene_play": "👨‍👧‍👦"
   },
   "slides": [
     {
@@ -432,30 +433,30 @@
         "more": "vo_g1b_more"
       },
       "data": {
-        "image_id": "scene_people",
+        "image_id": "scene_play",
         "visible_boxes": true,
         "hotspots": [
           {
-            "x": 10.9,
-            "y": 10.0,
-            "w": 22.0,
-            "h": 87.0,
+            "x": 7,
+            "y": 8,
+            "w": 27,
+            "h": 88,
             "correct": true,
             "label_hi": "अमन"
           },
           {
-            "x": 37.9,
+            "x": 36,
             "y": 1.5,
-            "w": 25.0,
-            "h": 96.0,
+            "w": 27,
+            "h": 95,
             "correct": false,
             "label_hi": "दादाजी"
           },
           {
-            "x": 67.0,
-            "y": 10.0,
-            "w": 22.0,
-            "h": 87.0,
+            "x": 64,
+            "y": 10,
+            "w": 30,
+            "h": 86,
             "correct": true,
             "label_hi": "रिया"
           }
@@ -507,7 +508,6 @@
         "auto": false,
         "shuffle": false,
         "reveal_seq": true,
-        "silent_options": true,
         "image_above_options": true,
         "hint1_vo": true
       },
@@ -558,7 +558,6 @@
         "auto": false,
         "shuffle": false,
         "reveal_seq": true,
-        "silent_options": true,
         "image_above_options": true,
         "hint1_vo": true
       },
@@ -609,7 +608,6 @@
         "auto": false,
         "shuffle": false,
         "reveal_seq": true,
-        "silent_options": true,
         "image_above_options": true,
         "hint1_vo": true
       },
@@ -702,7 +700,6 @@
               "auto": false,
               "shuffle": false,
               "reveal_seq": true,
-              "silent_options": true,
               "mastery": true,
               "puzzle": true,
               "puzzle_image": "puzzle_full"
@@ -754,7 +751,6 @@
               "auto": false,
               "shuffle": false,
               "reveal_seq": true,
-              "silent_options": true,
               "mastery": true,
               "puzzle": true,
               "puzzle_image": "puzzle_full",
@@ -810,7 +806,6 @@
               "auto": false,
               "shuffle": false,
               "reveal_seq": true,
-              "silent_options": true,
               "mastery": true,
               "puzzle": true,
               "puzzle_image": "puzzle_full",
@@ -930,7 +925,6 @@
               "auto": false,
               "shuffle": false,
               "reveal_seq": true,
-              "silent_options": true,
               "mastery": true,
               "puzzle": true,
               "puzzle_image": "puzzle_full",
@@ -986,7 +980,6 @@
               "auto": false,
               "shuffle": false,
               "reveal_seq": true,
-              "silent_options": true,
               "mastery": true,
               "puzzle": true,
               "puzzle_image": "puzzle_full",
@@ -1230,7 +1223,8 @@
       "face_ghabraya": "assets/Images/face_ghabraya.webp",
       "face_neend": "assets/Images/face_neend.webp",
       "scene_people": "assets/Images/scene_people.webp",
-      "puzzle_full": "assets/Images/puzzle_full.webp"
+      "puzzle_full": "assets/Images/puzzle_full.webp",
+      "scene_play": "assets/Images/scene_play.webp"
     },
     "audio_ext": "ogg",
     "img_ext": "webp",

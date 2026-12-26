@@ -38,6 +38,16 @@ for n in range(1, 11):
 for k in ('q_g2', 'q_g3', 'q_g4', 'face_khush', 'face_ghabraya', 'face_neend'):
     IMG[k] = webp(k + '.png', k)
 IMG['scene_people'] = webp('scene_g1.png', 'scene_people')
+IMG['scene_play'] = webp('../ideas/page-14.png', 'scene_play', q=90)
+# Inline the mask URLs so outlines also work when opened from disk.
+import base64
+from pathlib import Path
+outline = Path(__file__).parent / 'outline'
+styles = (outline / 'people.css').read_text()
+for pattern, mime in [('sil_*.png','image/png'), ('ring_*.svg','image/svg+xml'), ('rim_*.svg','image/svg+xml')]:
+    for mask in outline.glob(pattern):
+        styles = styles.replace('assets/Images/' + mask.name, 'data:' + mime + ';base64,' + base64.b64encode(mask.read_bytes()).decode())
+Path(OUT, 'assets/people-outlines.css').write_text(styles)
 IMG['puzzle_full'] = webp('puzzle_full.png', 'puzzle_full')
 webp('title_page.png', 'title_page')
 for f in ('last_swifty_happy.webp', 'last_swifty_shabaash.webp', 'last_swifty_talk.webp'):   # Swiftee on the end screen
@@ -129,14 +139,15 @@ for n, (img, text) in enumerate(STORY, 1):
                    "data": {"passage": {"image_id": img, "lines": [{"text": text, "audio": f"vo_story_{n}"}]},
                             "read_with_mic": True, "page_no": n, "page_total": 10}, "signals": {"on_complete": []}})
 slides.append(gate(2, "guided", "vo_pt2", "चलिए, साथ में करें!", "🤝", 2))
+play_people = [('अमन', 7, 8, 27, 88), ('दादाजी', 36, 1.5, 27, 95), ('रिया', 64, 10, 30, 86)]
 for t in TAP:
     k = t['id'].lower()
     au = {"prompt": f"vo_{k}_q", "try_again": "vo_try", "hint": f"vo_{k}_hint2", "reveal": f"vo_{k}_hint3", "correct": f"vo_{k}_ok"}
     if 'more' in t: au['more'] = f"vo_{k}_more"
     slides.append({"id": t['id'], "phase": "guided", "eis": "iconic", "type": "TAP_IN_SCENE", "prompt_hi": t['q'], "audio": au,
-                   "data": {"image_id": "scene_people", "visible_boxes": True,
+                   "data": {"image_id": "scene_play" if k == "g1b" else "scene_people", "visible_boxes": True,
                             "hotspots": [{"x": x, "y": y, "w": w, "h": h, "correct": name in t['right'], "label_hi": name}
-                                         for name, x, y, w, h in PEOPLE],
+                                         for name, x, y, w, h in (play_people if k == "g1b" else PEOPLE)],
                             "signal_name": "scene_tap_first_try"}, "signals": {"on_complete": []}})
 def mcq(sid, phase, img, q, opts, right, puzzle):
     k = sid.lower()
@@ -149,7 +160,7 @@ def mcq(sid, phase, img, q, opts, right, puzzle):
         options.append(op)
     d = {"qtype": "inference", "passage": {"image_id": img, "lines": []}, "evidence": [], "options": options,
          "signal_name": "evidence_qa_first_try", "highlight": False, "auto": False, "shuffle": False,
-         "reveal_seq": True, "silent_options": True}
+         "reveal_seq": True}
     if puzzle:
         d.update({"mastery": True, "puzzle": True, "puzzle_image": "puzzle_full"})
         if not isinstance(opts[0], tuple): d["big_card"] = {"wide": True, "extra_top": 34}
@@ -193,7 +204,7 @@ card = {
     "phase_distribution": {"tutorial": 11, "guided": 6, "practice": 3},
     "scaffold_rules": ref["scaffold_rules"],
     "signals_expected": ref["signals_expected"],
-    "_emoji_fallback": {"story_%02d" % n: "📖" for n in range(1, 11)} | {"scene_people": "👨‍👧‍👦", "puzzle_full": "🧩",
+    "_emoji_fallback": {"story_%02d" % n: "📖" for n in range(1, 11)} | {"scene_people": "👨‍👧‍👦", "scene_play": "👨‍👧‍👦", "puzzle_full": "🧩",
                         "face_khush": "😄", "face_ghabraya": "😰", "face_neend": "😴"},
     "slides": slides,
     "assets": {"audio": AUD, "audio_text": {k: v for k, v in VO.items()}, "image": IMG,
@@ -275,29 +286,6 @@ css = '''
 .sg-btn.sg-busy{filter:grayscale(1) brightness(1.15) !important;opacity:.55 !important;animation:none !important;pointer-events:none !important;cursor:default;}
 /* QA BUG_07: answered screen - leftover options take no hover and no tap */
 body.answer-locked :is(.opt-cell,.tis-hot):not(.reveal-hold):not(.identify-glow){pointer-events:none !important;cursor:default !important;}
-/* G1 / G1B: no box around the people - a line that follows each person's own outline (ring_*.png, cut from
-   scene_people at its 1774x887 size, padded 30px = 17.2px on the stage). The tap area is still the rectangle. */
-.identify-boxes .tis-hot,.identify-boxes .tis-hot:hover,.identify-boxes .tis-hot.hit,.identify-boxes .tis-hot.pulse,
-.identify-boxes .tis-hot.identify-glow,.identify-boxes .tis-hot.reveal-hold{border:none !important;background:transparent !important;box-shadow:none !important;}
-.identify-boxes .tis-hot{filter:drop-shadow(0 1px 2px rgba(11,42,90,.35));}
-.identify-boxes .tis-hot::after{content:"";position:absolute;inset:-17.2px;pointer-events:none;background:#FFFFFF;
-  -webkit-mask:var(--ring) 0 0/100% 100% no-repeat;mask:var(--ring) 0 0/100% 100% no-repeat;transition:background .18s;}
-.identify-boxes .tis-hot[aria-label="अमन"]{--ring:url("assets/Images/ring_aman.png");}
-.identify-boxes .tis-hot[aria-label="दादाजी"]{--ring:url("assets/Images/ring_dadaji.png");}
-.identify-boxes .tis-hot[aria-label="रिया"]{--ring:url("assets/Images/ring_riya.png");}
-.identify-boxes .tis-hot:hover::after{background:#FFE69A;}
-.identify-boxes .tis-hot.hit::after{background:var(--correct,#00B132);}
-.identify-boxes .tis-hot.identify-glow,.identify-boxes .tis-hot.reveal-hold{filter:drop-shadow(0 0 6px rgba(255,194,35,.9));}
-.identify-boxes .tis-hot.identify-glow::after,.identify-boxes .tis-hot.reveal-hold::after{background:#FFD23F;}
-.identify-boxes .tis-hot.pulse::after{background:var(--correct,#00B132);}
-/* the faded (not-the-answer) people: the blur follows the person's shape too, not the tap rectangle */
-.identify-boxes .tis-hot[aria-label="अमन"]{--sil:url("assets/Images/sil_aman.png");}
-.identify-boxes .tis-hot[aria-label="दादाजी"]{--sil:url("assets/Images/sil_dadaji.png");}
-.identify-boxes .tis-hot[aria-label="रिया"]{--sil:url("assets/Images/sil_riya.png");}
-.identify-boxes .tis-hot.faded{-webkit-backdrop-filter:none !important;backdrop-filter:none !important;filter:none !important;}
-.identify-boxes .tis-hot.faded::before{content:"";position:absolute;inset:-17.2px;pointer-events:none;
-  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
-  -webkit-mask:var(--sil) 0 0/100% 100% no-repeat;mask:var(--sil) 0 0/100% 100% no-repeat;}
 .stage.story-reading .read-with-mic .ev-passage.big{top:var(--activity-frame-inset);height:calc(750px - 2*var(--activity-frame-inset));}
 .stage.story-reading .read-with-mic .ev-passage.big .story-frame{top:53px;left:calc(50% - 360px);width:720px;height:370px;max-width:none;max-height:none;min-height:0;flex-basis:auto;}
 .stage.story-reading .read-with-mic .ev-passage.big .story-caption{top:439px;left:calc(50% - 360px);width:720px;max-width:none;height:130px;min-height:130px;max-height:130px;flex-basis:auto;font-size:38px !important;line-height:1.4;padding:10px 24px;}
@@ -314,7 +302,9 @@ sub1('      mode="done";setNavActive(true);\n      $("audioChip").classList.remo
 sub1('  nudgeTimer: null,\n};\n', '  nudgeTimer: null,\n};\n/* QA BUG_07 (from HI03H05_L02_S01): once a screen is answered (state.locked) the options left on it take no\n   hover and no tap until the screen changes. Mirrored onto <body> so the stylesheet can do it; the answer the\n   hand points at after the 3rd miss (.reveal-hold / .identify-glow) stays tappable. */\n(function () {\n  let v = state.locked;\n  Object.defineProperty(state, "locked", {\n    configurable: true, enumerable: true,\n    get() { return v; },\n    set(x) { v = !!x; if (document.body) document.body.classList.toggle("answer-locked", v); },\n  });\n})();\n')
 sub1('  const refresh = () => { setStartBtnReady(voDone); setSpeakerLive(!speaking); };', '  const refresh = () => {\n    setStartBtnReady(voDone); setSpeakerLive(!speaking);\n    // QA BUG_01: while the speaker replays the greeting, the play button is grey and takes no tap\n    const pb = $("sgBtn"); if (pb) pb.classList.toggle("sg-busy", voDone && speaking);\n  };')
 sub1('    if ($("sgBtn").classList.contains("sg-waiting") || coverCard.classList.contains("intro-playing")) return;', '    if ($("sgBtn").classList.contains("sg-waiting") || $("sgBtn").classList.contains("sg-busy") || coverCard.classList.contains("intro-playing")) return;')
-sub1('</head>', css)
+selector = 'frame.className = "tis-frame" + (d.visible_boxes ? " identify-boxes" : "");'
+sub1(selector, selector + '\n      frame.classList.toggle("play-scene", d.image_id === "scene_play");')
+sub1('</head>', css.replace('</head>', '<link rel="stylesheet" href="assets/people-outlines.css">\n</head>'))
 open(OUT + 'index.html', 'w', encoding='utf-8').write(h)
 
 # deploy settings, as in the Grade 2 repo

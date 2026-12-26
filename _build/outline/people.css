@@ -1,0 +1,34 @@
+/* G1 / G1B: no box around the people - a line that follows each person's own outline (ring_*.png, cut from
+   each scene at its 1774x887 size, padded 30px = 17.2px on the stage). The tap area is still the rectangle. */
+.identify-boxes .tis-hot,.identify-boxes .tis-hot:hover,.identify-boxes .tis-hot.hit,.identify-boxes .tis-hot.pulse,
+.identify-boxes .tis-hot.identify-glow,.identify-boxes .tis-hot.reveal-hold{border:none !important;background:transparent !important;box-shadow:none !important;}
+.identify-boxes .tis-hot{filter:drop-shadow(0 1px 1.5px #65352370);}
+/* Center both strokes on the same silhouette. Preserve the blur layer on faded choices. */
+.identify-boxes .tis-hot:not(.faded)::before{content:"";position:absolute;inset:-17.2px;pointer-events:none;background:#A64B24;
+  -webkit-mask:var(--rim) 0 0/100% 100% no-repeat;mask:var(--rim) 0 0/100% 100% no-repeat;}
+.identify-boxes .tis-hot::after{content:"";position:absolute;inset:-17.2px;pointer-events:none;background:#FFFDF4;
+  -webkit-mask:var(--ring) 0 0/100% 100% no-repeat;mask:var(--ring) 0 0/100% 100% no-repeat;transition:background .18s;}
+.identify-boxes .tis-hot[aria-label="अमन"]{--rim:url("assets/Images/rim_aman.svg");--ring:url("assets/Images/ring_aman.svg");}
+.identify-boxes .tis-hot[aria-label="दादाजी"]{--rim:url("assets/Images/rim_dadaji.svg");--ring:url("assets/Images/ring_dadaji.svg");}
+.identify-boxes .tis-hot[aria-label="रिया"]{--rim:url("assets/Images/rim_riya.svg");--ring:url("assets/Images/ring_riya.svg");}
+@media (hover:hover){
+  .identify-boxes .tis-hot:hover:where(:not(.hit,.pulse,.faded,.identify-glow,.reveal-hold)){
+    filter:drop-shadow(0 0 3px #ffda43) drop-shadow(0 0 7px #f6a600b3);
+  }
+  .identify-boxes .tis-hot:hover:where(:not(.faded))::after{background:#FFEA83;}
+}
+.identify-boxes .tis-hot.hit::after{background:#087734;}
+.identify-boxes .tis-hot.identify-glow,.identify-boxes .tis-hot.reveal-hold{animation:none;filter:drop-shadow(0 0 2px white) drop-shadow(0 0 6px #ffb600);}
+.identify-boxes .tis-hot.identify-glow::after,.identify-boxes .tis-hot.reveal-hold::after{background:#A44700;}
+.identify-boxes .tis-hot.pulse::after{background:#087734;}
+/* the faded (not-the-answer) people: the blur follows the person's shape too, not the tap rectangle */
+.identify-boxes .tis-hot[aria-label="अमन"]{--sil:url("assets/Images/sil_aman.png");}
+.identify-boxes .tis-hot[aria-label="दादाजी"]{--sil:url("assets/Images/sil_dadaji.png");}
+.identify-boxes .tis-hot[aria-label="रिया"]{--sil:url("assets/Images/sil_riya.png");}
+.identify-boxes .tis-hot.faded{-webkit-backdrop-filter:none !important;backdrop-filter:none !important;filter:none !important;}
+.identify-boxes .tis-hot.faded::before{content:"";position:absolute;inset:-17.2px;pointer-events:none;
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+  -webkit-mask:var(--sil) 0 0/100% 100% no-repeat;mask:var(--sil) 0 0/100% 100% no-repeat;}
+.identify-boxes.play-scene .tis-hot[aria-label="अमन"]{--rim:url("assets/Images/rim_play_aman.svg");--ring:url("assets/Images/ring_play_aman.svg");--sil:url("assets/Images/sil_play_aman.png");}
+.identify-boxes.play-scene .tis-hot[aria-label="दादाजी"]{--rim:url("assets/Images/rim_play_dadaji.svg");--ring:url("assets/Images/ring_play_dadaji.svg");--sil:url("assets/Images/sil_play_dadaji.png");}
+.identify-boxes.play-scene .tis-hot[aria-label="रिया"]{--rim:url("assets/Images/rim_play_riya.svg");--ring:url("assets/Images/ring_play_riya.svg");--sil:url("assets/Images/sil_play_riya.png");}
