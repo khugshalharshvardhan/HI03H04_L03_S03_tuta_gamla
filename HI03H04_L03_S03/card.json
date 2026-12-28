@@ -68,15 +68,15 @@
       "data": {
         "caption": {
           "text": "चलिए, शुरू करें!",
-          "at_ms": 4520,
+          "at_ms": 3840,
           "voiced_ms": [
             [
-              4520,
-              4960
+              3840,
+              4220
             ],
             [
-              5360,
-              6120
+              4520,
+              5080
             ]
           ]
         },
@@ -351,15 +351,15 @@
       "data": {
         "caption": {
           "text": "चलिए, साथ में करें!",
-          "at_ms": 6580,
+          "at_ms": 4660,
           "voiced_ms": [
             [
-              6580,
-              7040
+              4660,
+              4920
             ],
             [
-              7480,
-              8380
+              5160,
+              5840
             ]
           ]
         },
@@ -629,11 +629,11 @@
       "data": {
         "caption": {
           "text": "अब आपकी बारी!",
-          "at_ms": 2020,
+          "at_ms": 1360,
           "voiced_ms": [
             [
-              2020,
-              3100
+              1360,
+              2180
             ]
           ]
         },
@@ -1015,95 +1015,95 @@
   ],
   "assets": {
     "audio": {
-      "vo_landing": "assets/VO/vo_landing.ogg?v=1",
-      "vo_pt1": "assets/VO/vo_pt1.ogg?v=1",
-      "vo_pt2": "assets/VO/vo_pt2.ogg?v=1",
-      "vo_pt3": "assets/VO/vo_pt3.ogg?v=1",
-      "vo_read_instr": "assets/VO/vo_read_instr.ogg?v=1",
-      "vo_try": "assets/VO/vo_try.ogg?v=1",
-      "vo_shabash": "assets/VO/vo_shabash.ogg?v=1",
-      "vo_puzzle_cards": "assets/VO/vo_puzzle_cards.ogg?v=1",
-      "vo_puzzle_assemble": "assets/VO/vo_puzzle_assemble.ogg?v=1",
-      "vo_puzzle_complete": "assets/VO/vo_puzzle_complete.ogg?v=1",
-      "vo_cel": "assets/VO/vo_cel.ogg?v=1",
-      "vo_story_1": "assets/VO/vo_story_1.ogg?v=2",
-      "vo_story_2": "assets/VO/vo_story_2.ogg?v=2",
-      "vo_story_3": "assets/VO/vo_story_3.ogg?v=1",
-      "vo_story_4": "assets/VO/vo_story_4.ogg?v=1",
-      "vo_story_5": "assets/VO/vo_story_5.ogg?v=1",
-      "vo_story_6": "assets/VO/vo_story_6.ogg?v=1",
-      "vo_story_7": "assets/VO/vo_story_7.ogg?v=1",
-      "vo_story_8": "assets/VO/vo_story_8.ogg?v=1",
-      "vo_story_9": "assets/VO/vo_story_9.ogg?v=1",
-      "vo_story_10": "assets/VO/vo_story_10.ogg?v=1",
-      "vo_g1_q": "assets/VO/vo_g1_q.ogg?v=1",
-      "vo_g1_hint2": "assets/VO/vo_g1_hint2.ogg?v=1",
-      "vo_g1_hint3": "assets/VO/vo_g1_hint3.ogg?v=1",
-      "vo_g1_ok": "assets/VO/vo_g1_ok.ogg?v=1",
-      "vo_g1b_q": "assets/VO/vo_g1b_q.ogg?v=1",
-      "vo_g1b_hint2": "assets/VO/vo_g1b_hint2.ogg?v=1",
-      "vo_g1b_hint3": "assets/VO/vo_g1b_hint3.ogg?v=1",
-      "vo_g1b_ok": "assets/VO/vo_g1b_ok.ogg?v=1",
-      "vo_g1b_more": "assets/VO/vo_g1b_more.ogg?v=1",
-      "vo_g2_q": "assets/VO/vo_g2_q.ogg?v=2",
-      "vo_g2_hint2": "assets/VO/vo_g2_hint2.ogg?v=1",
-      "vo_g2_hint3": "assets/VO/vo_g2_hint3.ogg?v=1",
-      "vo_g2_o1": "assets/VO/vo_g2_o1.ogg?v=1",
-      "vo_g2_o2": "assets/VO/vo_g2_o2.ogg?v=1",
-      "vo_g2_o3": "assets/VO/vo_g2_o3.ogg?v=1",
-      "vo_g3_q": "assets/VO/vo_g3_q.ogg?v=1",
-      "vo_g3_hint2": "assets/VO/vo_g3_hint2.ogg?v=1",
-      "vo_g3_hint3": "assets/VO/vo_g3_hint3.ogg?v=1",
-      "vo_g3_o1": "assets/VO/vo_g3_o1.ogg?v=2",
-      "vo_g3_o2": "assets/VO/vo_g3_o2.ogg?v=2",
-      "vo_g3_o3": "assets/VO/vo_g3_o3.ogg?v=2",
-      "vo_g4_q": "assets/VO/vo_g4_q.ogg?v=1",
-      "vo_g4_hint2": "assets/VO/vo_g4_hint2.ogg?v=1",
-      "vo_g4_hint3": "assets/VO/vo_g4_hint3.ogg?v=1",
-      "vo_g4_o1": "assets/VO/vo_g4_o1.ogg?v=1",
-      "vo_g4_o2": "assets/VO/vo_g4_o2.ogg?v=2",
-      "vo_g4_o3": "assets/VO/vo_g4_o3.ogg?v=1",
-      "vo_p1_q": "assets/VO/vo_p1_q.ogg?v=1",
-      "vo_p1_hint2": "assets/VO/vo_p1_hint2.ogg?v=1",
-      "vo_p1_hint3": "assets/VO/vo_p1_hint3.ogg?v=1",
-      "vo_p1_o1": "assets/VO/vo_p1_o1.ogg?v=1",
-      "vo_p1_o2": "assets/VO/vo_p1_o2.ogg?v=1",
-      "vo_p1_o3": "assets/VO/vo_p1_o3.ogg?v=2",
-      "vo_p2_q": "assets/VO/vo_p2_q.ogg?v=1",
-      "vo_p2_hint2": "assets/VO/vo_p2_hint2.ogg?v=1",
-      "vo_p2_hint3": "assets/VO/vo_p2_hint3.ogg?v=1",
-      "vo_p2_o1": "assets/VO/vo_p2_o1.ogg?v=1",
-      "vo_p2_o2": "assets/VO/vo_p2_o2.ogg?v=1",
-      "vo_p2_o3": "assets/VO/vo_p2_o3.ogg?v=1",
-      "vo_p3_q": "assets/VO/vo_p3_q.ogg?v=2",
-      "vo_p3_hint2": "assets/VO/vo_p3_hint2.ogg?v=1",
-      "vo_p3_hint3": "assets/VO/vo_p3_hint3.ogg?v=1",
-      "vo_p3_o1": "assets/VO/vo_p3_o1.ogg?v=1",
-      "vo_p3_o2": "assets/VO/vo_p3_o2.ogg?v=1",
-      "vo_p3_o3": "assets/VO/vo_p3_o3.ogg?v=1",
-      "vo_p5_q": "assets/VO/vo_p5_q.ogg?v=1",
-      "vo_p5_hint2": "assets/VO/vo_p5_hint2.ogg?v=1",
-      "vo_p5_hint3": "assets/VO/vo_p5_hint3.ogg?v=1",
-      "vo_p5_o1": "assets/VO/vo_p5_o1.ogg?v=1",
-      "vo_p5_o2": "assets/VO/vo_p5_o2.ogg?v=1",
-      "vo_p5_o3": "assets/VO/vo_p5_o3.ogg?v=1",
-      "vo_p6_q": "assets/VO/vo_p6_q.ogg?v=1",
-      "vo_p6_hint2": "assets/VO/vo_p6_hint2.ogg?v=1",
-      "vo_p6_hint3": "assets/VO/vo_p6_hint3.ogg?v=1",
-      "vo_p6_o1": "assets/VO/vo_p6_o1.ogg?v=1",
-      "vo_p6_o2": "assets/VO/vo_p6_o2.ogg?v=1",
-      "vo_p6_o3": "assets/VO/vo_p6_o3.ogg?v=1",
-      "vo_p4_q": "assets/VO/vo_p4_q.ogg?v=1",
-      "vo_p4_ok": "assets/VO/vo_p4_ok.ogg?v=1",
-      "vo_w_toot": "assets/VO/vo_w_toot.ogg?v=1",
-      "vo_w_chhip": "assets/VO/vo_w_chhip.ogg?v=1",
-      "vo_w_phenki": "assets/VO/vo_w_phenki.ogg?v=1",
-      "vo_p4_b1_hint2": "assets/VO/vo_p4_b1_hint2.ogg?v=1",
-      "vo_p4_b1_hint3": "assets/VO/vo_p4_b1_hint3.ogg?v=1",
-      "vo_p4_b2_hint2": "assets/VO/vo_p4_b2_hint2.ogg?v=1",
-      "vo_p4_b2_hint3": "assets/VO/vo_p4_b2_hint3.ogg?v=1",
-      "vo_story_idle_nudge": "assets/VO/vo_read_instr.ogg?v=1",
-      "vo_review_puzzle_assemble": "assets/VO/vo_puzzle_assemble.ogg?v=1",
+      "vo_landing": "assets/VO/vo_landing.ogg?v=3",
+      "vo_pt1": "assets/VO/vo_pt1.ogg?v=3",
+      "vo_pt2": "assets/VO/vo_pt2.ogg?v=3",
+      "vo_pt3": "assets/VO/vo_pt3.ogg?v=3",
+      "vo_read_instr": "assets/VO/vo_read_instr.ogg?v=3",
+      "vo_try": "assets/VO/vo_try.ogg?v=3",
+      "vo_shabash": "assets/VO/vo_shabash.ogg?v=3",
+      "vo_puzzle_cards": "assets/VO/vo_puzzle_cards.ogg?v=3",
+      "vo_puzzle_assemble": "assets/VO/vo_puzzle_assemble.ogg?v=3",
+      "vo_puzzle_complete": "assets/VO/vo_puzzle_complete.ogg?v=3",
+      "vo_cel": "assets/VO/vo_cel.ogg?v=3",
+      "vo_story_1": "assets/VO/vo_story_1.ogg?v=3",
+      "vo_story_2": "assets/VO/vo_story_2.ogg?v=3",
+      "vo_story_3": "assets/VO/vo_story_3.ogg?v=3",
+      "vo_story_4": "assets/VO/vo_story_4.ogg?v=3",
+      "vo_story_5": "assets/VO/vo_story_5.ogg?v=3",
+      "vo_story_6": "assets/VO/vo_story_6.ogg?v=3",
+      "vo_story_7": "assets/VO/vo_story_7.ogg?v=3",
+      "vo_story_8": "assets/VO/vo_story_8.ogg?v=3",
+      "vo_story_9": "assets/VO/vo_story_9.ogg?v=3",
+      "vo_story_10": "assets/VO/vo_story_10.ogg?v=3",
+      "vo_g1_q": "assets/VO/vo_g1_q.ogg?v=3",
+      "vo_g1_hint2": "assets/VO/vo_g1_hint2.ogg?v=3",
+      "vo_g1_hint3": "assets/VO/vo_g1_hint3.ogg?v=3",
+      "vo_g1_ok": "assets/VO/vo_g1_ok.ogg?v=3",
+      "vo_g1b_q": "assets/VO/vo_g1b_q.ogg?v=3",
+      "vo_g1b_hint2": "assets/VO/vo_g1b_hint2.ogg?v=3",
+      "vo_g1b_hint3": "assets/VO/vo_g1b_hint3.ogg?v=3",
+      "vo_g1b_ok": "assets/VO/vo_g1b_ok.ogg?v=3",
+      "vo_g1b_more": "assets/VO/vo_g1b_more.ogg?v=3",
+      "vo_g2_q": "assets/VO/vo_g2_q.ogg?v=3",
+      "vo_g2_hint2": "assets/VO/vo_g2_hint2.ogg?v=3",
+      "vo_g2_hint3": "assets/VO/vo_g2_hint3.ogg?v=3",
+      "vo_g2_o1": "assets/VO/vo_g2_o1.ogg?v=3",
+      "vo_g2_o2": "assets/VO/vo_g2_o2.ogg?v=3",
+      "vo_g2_o3": "assets/VO/vo_g2_o3.ogg?v=3",
+      "vo_g3_q": "assets/VO/vo_g3_q.ogg?v=3",
+      "vo_g3_hint2": "assets/VO/vo_g3_hint2.ogg?v=3",
+      "vo_g3_hint3": "assets/VO/vo_g3_hint3.ogg?v=3",
+      "vo_g3_o1": "assets/VO/vo_g3_o1.ogg?v=3",
+      "vo_g3_o2": "assets/VO/vo_g3_o2.ogg?v=3",
+      "vo_g3_o3": "assets/VO/vo_g3_o3.ogg?v=3",
+      "vo_g4_q": "assets/VO/vo_g4_q.ogg?v=3",
+      "vo_g4_hint2": "assets/VO/vo_g4_hint2.ogg?v=3",
+      "vo_g4_hint3": "assets/VO/vo_g4_hint3.ogg?v=3",
+      "vo_g4_o1": "assets/VO/vo_g4_o1.ogg?v=3",
+      "vo_g4_o2": "assets/VO/vo_g4_o2.ogg?v=3",
+      "vo_g4_o3": "assets/VO/vo_g4_o3.ogg?v=3",
+      "vo_p1_q": "assets/VO/vo_p1_q.ogg?v=3",
+      "vo_p1_hint2": "assets/VO/vo_p1_hint2.ogg?v=3",
+      "vo_p1_hint3": "assets/VO/vo_p1_hint3.ogg?v=3",
+      "vo_p1_o1": "assets/VO/vo_p1_o1.ogg?v=3",
+      "vo_p1_o2": "assets/VO/vo_p1_o2.ogg?v=3",
+      "vo_p1_o3": "assets/VO/vo_p1_o3.ogg?v=3",
+      "vo_p2_q": "assets/VO/vo_p2_q.ogg?v=3",
+      "vo_p2_hint2": "assets/VO/vo_p2_hint2.ogg?v=3",
+      "vo_p2_hint3": "assets/VO/vo_p2_hint3.ogg?v=3",
+      "vo_p2_o1": "assets/VO/vo_p2_o1.ogg?v=3",
+      "vo_p2_o2": "assets/VO/vo_p2_o2.ogg?v=3",
+      "vo_p2_o3": "assets/VO/vo_p2_o3.ogg?v=3",
+      "vo_p3_q": "assets/VO/vo_p3_q.ogg?v=3",
+      "vo_p3_hint2": "assets/VO/vo_p3_hint2.ogg?v=3",
+      "vo_p3_hint3": "assets/VO/vo_p3_hint3.ogg?v=3",
+      "vo_p3_o1": "assets/VO/vo_p3_o1.ogg?v=3",
+      "vo_p3_o2": "assets/VO/vo_p3_o2.ogg?v=3",
+      "vo_p3_o3": "assets/VO/vo_p3_o3.ogg?v=3",
+      "vo_p5_q": "assets/VO/vo_p5_q.ogg?v=3",
+      "vo_p5_hint2": "assets/VO/vo_p5_hint2.ogg?v=3",
+      "vo_p5_hint3": "assets/VO/vo_p5_hint3.ogg?v=3",
+      "vo_p5_o1": "assets/VO/vo_p5_o1.ogg?v=3",
+      "vo_p5_o2": "assets/VO/vo_p5_o2.ogg?v=3",
+      "vo_p5_o3": "assets/VO/vo_p5_o3.ogg?v=3",
+      "vo_p6_q": "assets/VO/vo_p6_q.ogg?v=3",
+      "vo_p6_hint2": "assets/VO/vo_p6_hint2.ogg?v=3",
+      "vo_p6_hint3": "assets/VO/vo_p6_hint3.ogg?v=3",
+      "vo_p6_o1": "assets/VO/vo_p6_o1.ogg?v=3",
+      "vo_p6_o2": "assets/VO/vo_p6_o2.ogg?v=3",
+      "vo_p6_o3": "assets/VO/vo_p6_o3.ogg?v=3",
+      "vo_p4_q": "assets/VO/vo_p4_q.ogg?v=3",
+      "vo_p4_ok": "assets/VO/vo_p4_ok.ogg?v=3",
+      "vo_w_toot": "assets/VO/vo_w_toot.ogg?v=3",
+      "vo_w_chhip": "assets/VO/vo_w_chhip.ogg?v=3",
+      "vo_w_phenki": "assets/VO/vo_w_phenki.ogg?v=3",
+      "vo_p4_b1_hint2": "assets/VO/vo_p4_b1_hint2.ogg?v=3",
+      "vo_p4_b1_hint3": "assets/VO/vo_p4_b1_hint3.ogg?v=3",
+      "vo_p4_b2_hint2": "assets/VO/vo_p4_b2_hint2.ogg?v=3",
+      "vo_p4_b2_hint3": "assets/VO/vo_p4_b2_hint3.ogg?v=3",
+      "vo_story_idle_nudge": "assets/VO/vo_read_instr.ogg?v=3",
+      "vo_review_puzzle_assemble": "assets/VO/vo_puzzle_assemble.ogg?v=3",
       "bgm_mela": "assets/SFX/bgm_mela.ogg",
       "sfx_burst": "assets/SFX/sfx_burst.ogg",
       "sfx_celebrate": "assets/SFX/sfx_celebrate.ogg",
@@ -1230,1520 +1230,1356 @@
     "img_ext": "webp",
     "audio_timing": {
       "vo_landing": {
-        "s": 420,
-        "e": 8300,
+        "s": 460,
+        "e": 6000,
         "segs": [
           [
-            420,
-            1460
+            460,
+            1400
           ],
           [
-            2720,
-            3240
+            1660,
+            2560
           ],
           [
-            3420,
-            4040
+            3180,
+            4680
           ],
           [
-            5220,
-            5860
-          ],
-          [
-            6000,
-            7040
-          ],
-          [
-            7480,
-            8300
+            5120,
+            6000
           ]
         ]
       },
       "vo_pt1": {
-        "s": 400,
-        "e": 6120,
+        "s": 460,
+        "e": 5080,
         "segs": [
           [
-            400,
-            1640
+            460,
+            1660
           ],
           [
-            1760,
-            2700
-          ],
-          [
-            2880,
+            1920,
             3240
           ],
           [
-            4520,
-            4960
+            3840,
+            4220
           ],
           [
-            5360,
-            6120
+            4520,
+            5080
           ]
         ]
       },
       "vo_pt2": {
-        "s": 400,
-        "e": 8380,
+        "s": 480,
+        "e": 5840,
         "segs": [
           [
-            400,
+            480,
+            640
+          ],
+          [
+            780,
             1760
           ],
           [
-            2920,
-            4620
+            2260,
+            4200
           ],
           [
-            4740,
-            5360
+            4660,
+            4920
           ],
           [
-            6580,
-            7040
-          ],
-          [
-            7480,
-            8380
+            5160,
+            5840
           ]
         ]
       },
       "vo_pt3": {
-        "s": 420,
-        "e": 3100,
+        "s": 460,
+        "e": 2180,
         "segs": [
           [
-            420,
-            780
+            460,
+            900
           ],
           [
-            2020,
-            3100
+            1360,
+            2180
           ]
         ]
       },
       "vo_read_instr": {
-        "s": 420,
-        "e": 3420,
+        "s": 480,
+        "e": 3180,
         "segs": [
           [
-            420,
-            1500
+            480,
+            1940
           ],
           [
-            1660,
-            2100
-          ],
-          [
-            2240,
-            3420
+            2220,
+            3180
           ]
         ]
       },
       "vo_try": {
-        "s": 440,
-        "e": 4440,
+        "s": 460,
+        "e": 3080,
         "segs": [
           [
-            440,
-            1980
+            460,
+            1560
           ],
           [
-            3140,
-            4440
+            2020,
+            3080
           ]
         ]
       },
       "vo_shabash": {
-        "s": 460,
-        "e": 1160,
+        "s": 480,
+        "e": 1400,
         "segs": [
           [
-            460,
-            1160
+            480,
+            1400
           ]
         ]
       },
       "vo_puzzle_cards": {
-        "s": 520,
-        "e": 6740,
+        "s": 480,
+        "e": 5980,
         "segs": [
           [
-            520,
-            1380
+            480,
+            1240
           ],
           [
-            1520,
-            2580
+            1380,
+            1960
           ],
           [
-            2720,
-            3540
+            2240,
+            2560
           ],
           [
-            4880,
-            5840
+            2700,
+            3460
           ],
           [
-            5960,
-            6140
+            4120,
+            5100
           ],
           [
-            6300,
-            6740
+            5260,
+            5980
           ]
         ]
       },
       "vo_puzzle_assemble": {
-        "s": 420,
-        "e": 7840,
+        "s": 460,
+        "e": 5020,
         "segs": [
           [
-            420,
-            780
+            460,
+            980
           ],
           [
-            2080,
-            3660
+            1160,
+            2360
           ],
           [
-            4820,
-            4940
+            2560,
+            2620
           ],
           [
-            5100,
-            7840
+            2820,
+            5020
           ]
         ]
       },
       "vo_puzzle_complete": {
-        "s": 460,
-        "e": 4180,
+        "s": 480,
+        "e": 3600,
         "segs": [
           [
-            460,
-            1160
+            480,
+            1460
           ],
           [
-            2380,
-            4180
+            1940,
+            3600
           ]
         ]
       },
       "vo_cel": {
-        "s": 420,
-        "e": 7000,
+        "s": 480,
+        "e": 6020,
         "segs": [
           [
-            420,
-            1300
+            480,
+            1760
           ],
           [
-            1680,
-            2220
+            2200,
+            3020
           ],
           [
-            3380,
-            4700
+            3140,
+            3520
           ],
           [
-            5120,
-            7000
+            3900,
+            4480
+          ],
+          [
+            4840,
+            4980
+          ],
+          [
+            5140,
+            6020
           ]
         ]
       },
       "vo_story_1": {
-        "s": 420,
-        "e": 7040,
+        "s": 460,
+        "e": 6500,
         "segs": [
           [
-            420,
-            3500
+            460,
+            3580
           ],
           [
-            4740,
-            7040
+            4240,
+            6500
           ]
         ]
       },
       "vo_story_2": {
         "s": 420,
-        "e": 7540,
+        "e": 5980,
         "segs": [
           [
             420,
-            2460
+            3020
           ],
           [
-            2620,
-            3240
-          ],
-          [
-            4440,
-            6460
-          ],
-          [
-            6600,
-            7540
+            3360,
+            5980
           ]
         ]
       },
       "vo_story_3": {
-        "s": 420,
-        "e": 5460,
+        "s": 500,
+        "e": 4340,
         "segs": [
           [
-            420,
-            2520
+            500,
+            2460
           ],
           [
-            3700,
-            4380
-          ],
-          [
-            4500,
-            5460
+            2920,
+            4340
           ]
         ]
       },
       "vo_story_4": {
-        "s": 400,
-        "e": 6360,
+        "s": 480,
+        "e": 5540,
         "segs": [
           [
-            400,
-            2400
+            480,
+            2520
           ],
           [
-            3600,
-            4140
+            3000,
+            3520
           ],
           [
-            4260,
-            6360
+            3700,
+            4740
+          ],
+          [
+            4900,
+            5540
           ]
         ]
       },
       "vo_story_5": {
-        "s": 420,
-        "e": 6540,
+        "s": 480,
+        "e": 5640,
         "segs": [
           [
-            420,
-            1520
+            480,
+            1500
           ],
           [
-            2680,
-            4100
+            2040,
+            3080
           ],
           [
-            4560,
-            4940
+            3840,
+            4140
           ],
           [
-            5360,
-            6540
+            4640,
+            5640
           ]
         ]
       },
       "vo_story_6": {
-        "s": 420,
-        "e": 4920,
+        "s": 480,
+        "e": 4540,
         "segs": [
           [
-            420,
-            1280
+            480,
+            1380
           ],
           [
-            1640,
-            2320
+            1760,
+            2440
           ],
           [
-            2900,
-            4920
+            2800,
+            4540
           ]
         ]
       },
       "vo_story_7": {
-        "s": 420,
-        "e": 6420,
+        "s": 480,
+        "e": 5400,
         "segs": [
           [
-            420,
-            2440
+            480,
+            2100
           ],
           [
-            3600,
-            4520
+            2660,
+            3500
           ],
           [
-            4680,
-            6420
+            3640,
+            5400
           ]
         ]
       },
       "vo_story_8": {
-        "s": 420,
-        "e": 5220,
+        "s": 460,
+        "e": 5020,
         "segs": [
           [
-            420,
-            2240
+            460,
+            2080
           ],
           [
-            2620,
-            3340
+            2740,
+            3360
           ],
           [
-            3760,
-            5220
+            3860,
+            5020
           ]
         ]
       },
       "vo_story_9": {
-        "s": 400,
-        "e": 7120,
+        "s": 500,
+        "e": 6000,
         "segs": [
           [
-            400,
-            2580
+            500,
+            2300
           ],
           [
-            2960,
-            5200
+            2860,
+            4900
           ],
           [
-            6420,
-            7120
+            5280,
+            6000
           ]
         ]
       },
       "vo_story_10": {
         "s": 460,
-        "e": 3680,
+        "e": 3520,
         "segs": [
           [
             460,
             660
           ],
           [
-            800,
-            2700
-          ],
-          [
-            2860,
-            3680
-          ]
-        ]
-      },
-      "vo_g1_q": {
-        "s": 420,
-        "e": 6880,
-        "segs": [
-          [
-            420,
-            2520
-          ],
-          [
-            2660,
-            3620
-          ],
-          [
-            4960,
-            5500
-          ],
-          [
-            5640,
-            5840
-          ],
-          [
-            5980,
-            6880
-          ]
-        ]
-      },
-      "vo_g1_hint2": {
-        "s": 420,
-        "e": 4940,
-        "segs": [
-          [
-            420,
-            1980
-          ],
-          [
-            3240,
-            4940
-          ]
-        ]
-      },
-      "vo_g1_hint3": {
-        "s": 420,
-        "e": 6600,
-        "segs": [
-          [
-            420,
-            2900
-          ],
-          [
-            4060,
-            4920
-          ],
-          [
-            5260,
-            5680
-          ],
-          [
-            5820,
-            5980
-          ],
-          [
-            6140,
-            6600
-          ]
-        ]
-      },
-      "vo_g1_ok": {
-        "s": 460,
-        "e": 2800,
-        "segs": [
-          [
-            460,
-            2800
-          ]
-        ]
-      },
-      "vo_g1b_q": {
-        "s": 400,
-        "e": 5840,
-        "segs": [
-          [
-            400,
-            2660
-          ],
-          [
-            3900,
-            4140
-          ],
-          [
-            4300,
-            4460
-          ],
-          [
-            4600,
-            4800
-          ],
-          [
-            4940,
-            5840
-          ]
-        ]
-      },
-      "vo_g1b_hint2": {
-        "s": 400,
-        "e": 7400,
-        "segs": [
-          [
-            400,
-            2480
-          ],
-          [
-            3680,
-            5340
-          ],
-          [
-            5500,
-            6040
-          ],
-          [
-            6200,
-            7400
-          ]
-        ]
-      },
-      "vo_g1b_hint3": {
-        "s": 420,
-        "e": 6600,
-        "segs": [
-          [
-            420,
-            2920
-          ],
-          [
-            4220,
-            4500
-          ],
-          [
-            4640,
-            5700
-          ],
-          [
-            5840,
-            6000
-          ],
-          [
-            6140,
-            6600
-          ]
-        ]
-      },
-      "vo_g1b_ok": {
-        "s": 420,
-        "e": 2920,
-        "segs": [
-          [
-            420,
-            2920
-          ]
-        ]
-      },
-      "vo_g1b_more": {
-        "s": 420,
-        "e": 3700,
-        "segs": [
-          [
-            420,
-            940
-          ],
-          [
-            2100,
-            2320
-          ],
-          [
-            2460,
-            3700
-          ]
-        ]
-      },
-      "vo_g2_q": {
-        "s": 400,
-        "e": 3800,
-        "segs": [
-          [
-            400,
-            1860
-          ],
-          [
-            1980,
-            3800
-          ]
-        ]
-      },
-      "vo_g2_hint2": {
-        "s": 400,
-        "e": 7380,
-        "segs": [
-          [
-            400,
-            1220
-          ],
-          [
-            1340,
-            1640
-          ],
-          [
-            1760,
-            3060
-          ],
-          [
-            4320,
-            5000
-          ],
-          [
-            5400,
-            7380
-          ]
-        ]
-      },
-      "vo_g2_hint3": {
-        "s": 420,
-        "e": 6420,
-        "segs": [
-          [
-            420,
-            2160
-          ],
-          [
-            3340,
-            4260
-          ],
-          [
-            4380,
-            4740
-          ],
-          [
-            5100,
-            5540
-          ],
-          [
-            5660,
-            5820
-          ],
-          [
-            5980,
-            6420
-          ]
-        ]
-      },
-      "vo_g2_o1": {
-        "s": 420,
-        "e": 1780,
-        "segs": [
-          [
-            420,
-            1780
-          ]
-        ]
-      },
-      "vo_g2_o2": {
-        "s": 400,
-        "e": 1860,
-        "segs": [
-          [
-            400,
-            1860
-          ]
-        ]
-      },
-      "vo_g2_o3": {
-        "s": 420,
-        "e": 2420,
-        "segs": [
-          [
-            420,
-            2420
-          ]
-        ]
-      },
-      "vo_g3_q": {
-        "s": 440,
-        "e": 4100,
-        "segs": [
-          [
-            440,
-            1800
-          ],
-          [
-            2980,
-            4100
-          ]
-        ]
-      },
-      "vo_g3_hint2": {
-        "s": 420,
-        "e": 9000,
-        "segs": [
-          [
-            420,
-            1340
-          ],
-          [
-            1680,
-            4080
-          ],
-          [
-            4200,
-            4860
-          ],
-          [
-            6140,
-            9000
-          ]
-        ]
-      },
-      "vo_g3_hint3": {
-        "s": 400,
-        "e": 8040,
-        "segs": [
-          [
-            400,
-            1600
-          ],
-          [
-            2100,
-            3780
-          ],
-          [
-            4960,
-            5880
-          ],
-          [
-            6000,
-            6360
-          ],
-          [
-            6720,
-            7140
-          ],
-          [
-            7260,
-            7440
-          ],
-          [
-            7580,
-            8040
-          ]
-        ]
-      },
-      "vo_g3_o1": {
-        "s": 420,
-        "e": 3180,
-        "segs": [
-          [
-            420,
-            720
-          ],
-          [
-            1200,
-            3180
-          ]
-        ]
-      },
-      "vo_g3_o2": {
-        "s": 420,
-        "e": 3280,
-        "segs": [
-          [
-            420,
-            720
-          ],
-          [
-            1220,
-            3280
-          ]
-        ]
-      },
-      "vo_g3_o3": {
-        "s": 400,
-        "e": 3780,
-        "segs": [
-          [
-            400,
-            820
-          ],
-          [
-            1400,
-            3020
-          ],
-          [
-            3160,
-            3780
-          ]
-        ]
-      },
-      "vo_g4_q": {
-        "s": 400,
-        "e": 3680,
-        "segs": [
-          [
-            400,
-            1940
-          ],
-          [
-            2400,
-            3120
-          ],
-          [
-            3240,
-            3680
-          ]
-        ]
-      },
-      "vo_g4_hint2": {
-        "s": 440,
-        "e": 9040,
-        "segs": [
-          [
-            440,
-            2420
-          ],
-          [
-            3600,
-            4620
-          ],
-          [
-            4960,
-            5940
-          ],
-          [
-            6360,
-            7300
-          ],
-          [
-            7480,
-            8080
-          ],
-          [
-            8240,
-            9040
-          ]
-        ]
-      },
-      "vo_g4_hint3": {
-        "s": 420,
-        "e": 6920,
-        "segs": [
-          [
-            420,
-            2700
-          ],
-          [
-            3860,
-            4760
-          ],
-          [
-            4900,
-            5240
-          ],
-          [
-            5600,
-            6320
-          ],
-          [
-            6480,
-            6920
-          ]
-        ]
-      },
-      "vo_g4_o1": {
-        "s": 400,
-        "e": 2420,
-        "segs": [
-          [
-            400,
-            2420
-          ]
-        ]
-      },
-      "vo_g4_o2": {
-        "s": 420,
-        "e": 2500,
-        "segs": [
-          [
-            420,
-            2500
-          ]
-        ]
-      },
-      "vo_g4_o3": {
-        "s": 420,
-        "e": 2680,
-        "segs": [
-          [
-            420,
-            2680
-          ]
-        ]
-      },
-      "vo_p1_q": {
-        "s": 400,
-        "e": 3380,
-        "segs": [
-          [
-            400,
-            3380
-          ]
-        ]
-      },
-      "vo_p1_hint2": {
-        "s": 420,
-        "e": 5840,
-        "segs": [
-          [
-            420,
-            1980
-          ],
-          [
-            3200,
-            3860
-          ],
-          [
-            4340,
-            5840
-          ]
-        ]
-      },
-      "vo_p1_hint3": {
-        "s": 420,
-        "e": 6220,
-        "segs": [
-          [
-            420,
-            2000
-          ],
-          [
-            3140,
-            4060
-          ],
-          [
-            4180,
-            4540
-          ],
-          [
-            4900,
-            5320
-          ],
-          [
-            5440,
-            5620
-          ],
-          [
-            5760,
-            6220
-          ]
-        ]
-      },
-      "vo_p1_o1": {
-        "s": 420,
-        "e": 900,
-        "segs": [
-          [
-            420,
-            900
-          ]
-        ]
-      },
-      "vo_p1_o2": {
-        "s": 400,
-        "e": 1360,
-        "segs": [
-          [
-            400,
-            1360
-          ]
-        ]
-      },
-      "vo_p1_o3": {
-        "s": 400,
-        "e": 960,
-        "segs": [
-          [
-            400,
-            960
-          ]
-        ]
-      },
-      "vo_p2_q": {
-        "s": 420,
-        "e": 2900,
-        "segs": [
-          [
-            420,
-            1860
-          ],
-          [
-            1980,
-            2900
-          ]
-        ]
-      },
-      "vo_p2_hint2": {
-        "s": 420,
-        "e": 7920,
-        "segs": [
-          [
-            420,
-            4200
-          ],
-          [
-            5460,
-            6120
-          ],
-          [
-            6480,
-            7920
-          ]
-        ]
-      },
-      "vo_p2_hint3": {
-        "s": 440,
-        "e": 7040,
-        "segs": [
-          [
-            440,
-            2760
-          ],
-          [
-            3960,
-            4860
-          ],
-          [
-            5000,
-            5360
-          ],
-          [
-            5720,
-            6140
-          ],
-          [
-            6260,
-            6440
-          ],
-          [
-            6580,
-            7040
-          ]
-        ]
-      },
-      "vo_p2_o1": {
-        "s": 420,
-        "e": 2300,
-        "segs": [
-          [
-            420,
-            1200
-          ],
-          [
-            1340,
-            2300
-          ]
-        ]
-      },
-      "vo_p2_o2": {
-        "s": 420,
-        "e": 2860,
-        "segs": [
-          [
-            420,
-            2860
-          ]
-        ]
-      },
-      "vo_p2_o3": {
-        "s": 440,
-        "e": 2760,
-        "segs": [
-          [
-            440,
-            2760
-          ]
-        ]
-      },
-      "vo_p3_q": {
-        "s": 420,
-        "e": 3520,
-        "segs": [
-          [
-            420,
-            2320
-          ],
-          [
-            2720,
+            780,
             3520
           ]
         ]
       },
-      "vo_p3_hint2": {
+      "vo_g1_q": {
+        "s": 360,
+        "e": 4780,
+        "segs": [
+          [
+            360,
+            3000
+          ],
+          [
+            3380,
+            4780
+          ]
+        ]
+      },
+      "vo_g1_hint2": {
+        "s": 460,
+        "e": 3800,
+        "segs": [
+          [
+            460,
+            1880
+          ],
+          [
+            2480,
+            3800
+          ]
+        ]
+      },
+      "vo_g1_hint3": {
+        "s": 460,
+        "e": 5240,
+        "segs": [
+          [
+            460,
+            2740
+          ],
+          [
+            3260,
+            4060
+          ],
+          [
+            4400,
+            5240
+          ]
+        ]
+      },
+      "vo_g1_ok": {
         "s": 480,
-        "e": 5040,
+        "e": 2580,
         "segs": [
           [
             480,
-            1100
+            2580
+          ]
+        ]
+      },
+      "vo_g1b_q": {
+        "s": 500,
+        "e": 4160,
+        "segs": [
+          [
+            500,
+            2400
           ],
           [
-            1480,
-            5040
+            2780,
+            2980
+          ],
+          [
+            3100,
+            4160
+          ]
+        ]
+      },
+      "vo_g1b_hint2": {
+        "s": 480,
+        "e": 5880,
+        "segs": [
+          [
+            480,
+            2280
+          ],
+          [
+            2800,
+            4040
+          ],
+          [
+            4340,
+            5880
+          ]
+        ]
+      },
+      "vo_g1b_hint3": {
+        "s": 480,
+        "e": 5420,
+        "segs": [
+          [
+            480,
+            2760
+          ],
+          [
+            3420,
+            3660
+          ],
+          [
+            3820,
+            5420
+          ]
+        ]
+      },
+      "vo_g1b_ok": {
+        "s": 480,
+        "e": 3460,
+        "segs": [
+          [
+            480,
+            960
+          ],
+          [
+            1180,
+            1800
+          ],
+          [
+            2020,
+            3460
+          ]
+        ]
+      },
+      "vo_g1b_more": {
+        "s": 440,
+        "e": 2660,
+        "segs": [
+          [
+            440,
+            1040
+          ],
+          [
+            1300,
+            1660
+          ],
+          [
+            1820,
+            2660
+          ]
+        ]
+      },
+      "vo_g2_q": {
+        "s": 460,
+        "e": 3560,
+        "segs": [
+          [
+            460,
+            1900
+          ],
+          [
+            2040,
+            3560
+          ]
+        ]
+      },
+      "vo_g2_hint2": {
+        "s": 460,
+        "e": 5400,
+        "segs": [
+          [
+            460,
+            1200
+          ],
+          [
+            1340,
+            1660
+          ],
+          [
+            1820,
+            2880
+          ],
+          [
+            3360,
+            3840
+          ],
+          [
+            4140,
+            5400
+          ]
+        ]
+      },
+      "vo_g2_hint3": {
+        "s": 460,
+        "e": 5020,
+        "segs": [
+          [
+            460,
+            1980
+          ],
+          [
+            2600,
+            3640
+          ],
+          [
+            4020,
+            5020
+          ]
+        ]
+      },
+      "vo_g2_o1": {
+        "s": 480,
+        "e": 2020,
+        "segs": [
+          [
+            480,
+            2020
+          ]
+        ]
+      },
+      "vo_g2_o2": {
+        "s": 480,
+        "e": 1980,
+        "segs": [
+          [
+            480,
+            1980
+          ]
+        ]
+      },
+      "vo_g2_o3": {
+        "s": 460,
+        "e": 2140,
+        "segs": [
+          [
+            460,
+            2140
+          ]
+        ]
+      },
+      "vo_g3_q": {
+        "s": 480,
+        "e": 3480,
+        "segs": [
+          [
+            480,
+            2000
+          ],
+          [
+            2580,
+            3480
+          ]
+        ]
+      },
+      "vo_g3_hint2": {
+        "s": 480,
+        "e": 6980,
+        "segs": [
+          [
+            480,
+            1380
+          ],
+          [
+            1720,
+            2220
+          ],
+          [
+            2340,
+            4120
+          ],
+          [
+            4680,
+            6980
+          ]
+        ]
+      },
+      "vo_g3_hint3": {
+        "s": 500,
+        "e": 6280,
+        "segs": [
+          [
+            500,
+            1680
+          ],
+          [
+            2020,
+            3420
+          ],
+          [
+            4000,
+            4940
+          ],
+          [
+            5340,
+            6280
+          ]
+        ]
+      },
+      "vo_g3_o1": {
+        "s": 460,
+        "e": 2980,
+        "segs": [
+          [
+            460,
+            880
+          ],
+          [
+            1240,
+            2980
+          ]
+        ]
+      },
+      "vo_g3_o2": {
+        "s": 440,
+        "e": 3020,
+        "segs": [
+          [
+            440,
+            900
+          ],
+          [
+            1340,
+            3020
+          ]
+        ]
+      },
+      "vo_g3_o3": {
+        "s": 480,
+        "e": 3160,
+        "segs": [
+          [
+            480,
+            940
+          ],
+          [
+            1340,
+            2100
+          ],
+          [
+            2240,
+            3160
+          ]
+        ]
+      },
+      "vo_g4_q": {
+        "s": 460,
+        "e": 3080,
+        "segs": [
+          [
+            460,
+            1760
+          ],
+          [
+            2060,
+            3080
+          ]
+        ]
+      },
+      "vo_g4_hint2": {
+        "s": 460,
+        "e": 7360,
+        "segs": [
+          [
+            460,
+            2220
+          ],
+          [
+            2880,
+            3780
+          ],
+          [
+            3960,
+            5060
+          ],
+          [
+            5360,
+            7360
+          ]
+        ]
+      },
+      "vo_g4_hint3": {
+        "s": 460,
+        "e": 5400,
+        "segs": [
+          [
+            460,
+            2640
+          ],
+          [
+            3120,
+            4060
+          ],
+          [
+            4400,
+            5400
+          ]
+        ]
+      },
+      "vo_g4_o1": {
+        "s": 200,
+        "e": 2300,
+        "segs": [
+          [
+            200,
+            2300
+          ]
+        ]
+      },
+      "vo_g4_o2": {
+        "s": 440,
+        "e": 2460,
+        "segs": [
+          [
+            440,
+            1500
+          ],
+          [
+            1640,
+            2460
+          ]
+        ]
+      },
+      "vo_g4_o3": {
+        "s": 460,
+        "e": 2440,
+        "segs": [
+          [
+            460,
+            2440
+          ]
+        ]
+      },
+      "vo_p1_q": {
+        "s": 480,
+        "e": 3080,
+        "segs": [
+          [
+            480,
+            3080
+          ]
+        ]
+      },
+      "vo_p1_hint2": {
+        "s": 460,
+        "e": 4580,
+        "segs": [
+          [
+            460,
+            1900
+          ],
+          [
+            2480,
+            3020
+          ],
+          [
+            3220,
+            4580
+          ]
+        ]
+      },
+      "vo_p1_hint3": {
+        "s": 480,
+        "e": 4740,
+        "segs": [
+          [
+            480,
+            1960
+          ],
+          [
+            2440,
+            3440
+          ],
+          [
+            3760,
+            4740
+          ]
+        ]
+      },
+      "vo_p1_o1": {
+        "s": 440,
+        "e": 980,
+        "segs": [
+          [
+            440,
+            980
+          ]
+        ]
+      },
+      "vo_p1_o2": {
+        "s": 440,
+        "e": 1500,
+        "segs": [
+          [
+            440,
+            1500
+          ]
+        ]
+      },
+      "vo_p1_o3": {
+        "s": 460,
+        "e": 1140,
+        "segs": [
+          [
+            460,
+            1140
+          ]
+        ]
+      },
+      "vo_p2_q": {
+        "s": 500,
+        "e": 2780,
+        "segs": [
+          [
+            500,
+            2780
+          ]
+        ]
+      },
+      "vo_p2_hint2": {
+        "s": 460,
+        "e": 6200,
+        "segs": [
+          [
+            460,
+            3780
+          ],
+          [
+            4220,
+            4640
+          ],
+          [
+            5060,
+            6200
+          ]
+        ]
+      },
+      "vo_p2_hint3": {
+        "s": 460,
+        "e": 5080,
+        "segs": [
+          [
+            460,
+            2340
+          ],
+          [
+            2800,
+            3800
+          ],
+          [
+            4120,
+            5080
+          ]
+        ]
+      },
+      "vo_p2_o1": {
+        "s": 480,
+        "e": 2140,
+        "segs": [
+          [
+            480,
+            2140
+          ]
+        ]
+      },
+      "vo_p2_o2": {
+        "s": 480,
+        "e": 2580,
+        "segs": [
+          [
+            480,
+            2580
+          ]
+        ]
+      },
+      "vo_p2_o3": {
+        "s": 460,
+        "e": 2440,
+        "segs": [
+          [
+            460,
+            2440
+          ]
+        ]
+      },
+      "vo_p3_q": {
+        "s": 380,
+        "e": 2880,
+        "segs": [
+          [
+            380,
+            2140
+          ],
+          [
+            2280,
+            2880
+          ]
+        ]
+      },
+      "vo_p3_hint2": {
+        "s": 540,
+        "e": 4600,
+        "segs": [
+          [
+            540,
+            1120
+          ],
+          [
+            1680,
+            4600
           ]
         ]
       },
       "vo_p3_hint3": {
-        "s": 420,
-        "e": 6720,
+        "s": 380,
+        "e": 5060,
         "segs": [
           [
-            420,
-            2520
+            380,
+            2320
           ],
           [
-            3640,
-            4560
+            2760,
+            3780
           ],
           [
-            4680,
-            5040
+            4120,
+            4620
           ],
           [
-            5400,
-            5840
-          ],
-          [
-            5960,
-            6120
-          ],
-          [
-            6260,
-            6720
+            4740,
+            5060
           ]
         ]
       },
       "vo_p3_o1": {
-        "s": 420,
-        "e": 2520,
+        "s": 480,
+        "e": 2380,
         "segs": [
           [
-            420,
-            2520
+            480,
+            2380
           ]
         ]
       },
       "vo_p3_o2": {
-        "s": 400,
-        "e": 1880,
+        "s": 480,
+        "e": 2020,
         "segs": [
           [
-            400,
-            1880
+            480,
+            2020
           ]
         ]
       },
       "vo_p3_o3": {
-        "s": 460,
+        "s": 440,
         "e": 2120,
         "segs": [
           [
-            460,
+            440,
             580
           ],
           [
-            720,
+            740,
             2120
           ]
         ]
       },
       "vo_p5_q": {
-        "s": 420,
-        "e": 4380,
+        "s": 480,
+        "e": 3740,
         "segs": [
           [
-            420,
-            1640
+            480,
+            1180
           ],
           [
-            1780,
-            2620
+            1340,
+            2420
           ],
           [
-            3100,
-            3820
-          ],
-          [
-            3960,
-            4380
+            2740,
+            3740
           ]
         ]
       },
       "vo_p5_hint2": {
-        "s": 440,
-        "e": 6680,
+        "s": 480,
+        "e": 5540,
         "segs": [
           [
-            440,
-            1420
+            480,
+            1540
           ],
           [
-            1840,
-            2200
+            1860,
+            2360
           ],
           [
-            2320,
-            3660
+            2540,
+            3620
           ],
           [
-            4840,
-            4960
+            4120,
+            5280
           ],
           [
-            5120,
-            6680
+            5440,
+            5540
           ]
         ]
       },
       "vo_p5_hint3": {
-        "s": 400,
-        "e": 6620,
+        "s": 460,
+        "e": 5340,
         "segs": [
           [
-            400,
-            2380
+            460,
+            980
           ],
           [
-            3540,
-            4440
+            1100,
+            2480
           ],
           [
-            4580,
-            4940
+            2840,
+            3960
           ],
           [
-            5300,
-            5720
-          ],
-          [
-            5840,
-            6000
-          ],
-          [
-            6160,
-            6620
+            4320,
+            5340
           ]
         ]
       },
       "vo_p5_o1": {
-        "s": 400,
-        "e": 2360,
-        "segs": [
-          [
-            400,
-            600
-          ],
-          [
-            720,
-            2360
-          ]
-        ]
-      },
-      "vo_p5_o2": {
-        "s": 400,
+        "s": 460,
         "e": 2380,
         "segs": [
           [
-            400,
+            460,
+            640
+          ],
+          [
+            820,
             2380
           ]
         ]
       },
-      "vo_p5_o3": {
-        "s": 420,
-        "e": 2320,
+      "vo_p5_o2": {
+        "s": 460,
+        "e": 2240,
         "segs": [
           [
-            420,
-            2320
+            460,
+            2240
+          ]
+        ]
+      },
+      "vo_p5_o3": {
+        "s": 480,
+        "e": 2540,
+        "segs": [
+          [
+            480,
+            2540
           ]
         ]
       },
       "vo_p6_q": {
-        "s": 420,
-        "e": 2980,
+        "s": 480,
+        "e": 2600,
         "segs": [
           [
-            420,
-            1660
-          ],
-          [
-            1800,
-            2980
+            480,
+            2600
           ]
         ]
       },
       "vo_p6_hint2": {
-        "s": 420,
-        "e": 5360,
+        "s": 520,
+        "e": 4900,
         "segs": [
           [
-            420,
+            520,
             1360
           ],
           [
-            1820,
-            5360
+            1640,
+            2760
+          ],
+          [
+            3060,
+            4900
           ]
         ]
       },
       "vo_p6_hint3": {
-        "s": 400,
-        "e": 7280,
+        "s": 460,
+        "e": 5620,
         "segs": [
           [
-            400,
-            1480
+            460,
+            1440
           ],
           [
-            2040,
-            3040
+            1680,
+            2560
           ],
           [
-            4200,
-            5120
+            3120,
+            4160
           ],
           [
-            5240,
-            5600
-          ],
-          [
-            5960,
-            6400
-          ],
-          [
-            6520,
-            6680
-          ],
-          [
-            6820,
-            7280
+            4560,
+            5620
           ]
         ]
       },
       "vo_p6_o1": {
-        "s": 420,
-        "e": 2800,
+        "s": 500,
+        "e": 2440,
         "segs": [
           [
-            420,
-            1500
-          ],
-          [
-            2000,
-            2800
+            500,
+            2440
           ]
         ]
       },
       "vo_p6_o2": {
-        "s": 420,
-        "e": 2040,
+        "s": 380,
+        "e": 1920,
         "segs": [
           [
-            420,
-            1000
-          ],
-          [
-            1140,
-            2040
+            380,
+            1920
           ]
         ]
       },
       "vo_p6_o3": {
-        "s": 400,
-        "e": 3040,
+        "s": 480,
+        "e": 2520,
         "segs": [
           [
-            400,
-            1480
-          ],
-          [
-            2040,
-            3040
+            480,
+            2520
           ]
         ]
       },
       "vo_p4_q": {
-        "s": 480,
-        "e": 3240,
+        "s": 420,
+        "e": 3020,
         "segs": [
           [
-            480,
-            2240
+            420,
+            1680
           ],
           [
-            2380,
-            3240
+            1860,
+            3020
           ]
         ]
       },
       "vo_p4_ok": {
-        "s": 420,
-        "e": 4660,
+        "s": 480,
+        "e": 4060,
         "segs": [
           [
-            420,
-            2500
+            480,
+            2300
           ],
           [
-            3020,
-            4660
+            2680,
+            4060
           ]
         ]
       },
       "vo_w_toot": {
         "s": 480,
-        "e": 900,
+        "e": 880,
         "segs": [
           [
             480,
-            900
+            880
           ]
         ]
       },
       "vo_w_chhip": {
-        "s": 420,
-        "e": 660,
+        "s": 480,
+        "e": 720,
         "segs": [
           [
-            420,
-            660
+            480,
+            720
           ]
         ]
       },
       "vo_w_phenki": {
-        "s": 440,
-        "e": 1040,
+        "s": 340,
+        "e": 940,
         "segs": [
           [
-            440,
-            1040
+            340,
+            940
           ]
         ]
       },
       "vo_p4_b1_hint2": {
-        "s": 480,
-        "e": 3840,
+        "s": 460,
+        "e": 3520,
         "segs": [
           [
-            480,
-            1120
+            460,
+            1040
           ],
           [
-            1520,
-            3840
+            1540,
+            3520
           ]
         ]
       },
       "vo_p4_b1_hint3": {
-        "s": 420,
-        "e": 5260,
+        "s": 460,
+        "e": 4140,
         "segs": [
           [
-            420,
-            2200
+            460,
+            980
           ],
           [
-            3440,
-            5260
+            1140,
+            2320
+          ],
+          [
+            2860,
+            4140
           ]
         ]
       },
       "vo_p4_b2_hint2": {
         "s": 480,
-        "e": 3980,
+        "e": 3420,
         "segs": [
           [
             480,
-            1140
+            1040
           ],
           [
-            1580,
-            3980
+            1460,
+            3420
           ]
         ]
       },
       "vo_p4_b2_hint3": {
-        "s": 400,
-        "e": 5040,
+        "s": 480,
+        "e": 3940,
         "segs": [
           [
-            400,
-            800
+            480,
+            960
           ],
           [
-            920,
-            2020
+            1180,
+            2200
           ],
           [
-            3220,
-            5040
+            2620,
+            3940
           ]
         ]
       }
