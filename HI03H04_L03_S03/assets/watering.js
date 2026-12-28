@@ -1,10 +1,14 @@
 // Optional enhancement. The regular story picture stays in place until the artwork loads.
+// Like the other story pages (story-animation.js), it stands still until the sentence is read and then moves
+// with the voice: resolves to {play(audio), stop()}; play() runs the scene on audio.currentTime.
 window.animateWatering = function (picture) {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches ||
-      new URLSearchParams(location.search).get('watering') === 'off') return;
+      new URLSearchParams(location.search).get('watering') === 'off') return Promise.resolve();
+  return new Promise((resolve, reject) => {
   const art = new Image();
+  art.onerror = reject;
   art.onload = () => {
-    if (!picture.isConnected) return;
+    if (!picture.isConnected) return resolve();
     const canvas = document.createElement('canvas');
     canvas.width = 1774;
     canvas.height = 887;
@@ -65,13 +69,10 @@ window.animateWatering = function (picture) {
         drop(289+u*(i%2?18:-14),267-43*u*(1-u),u*3,1.45*(1-u));
       }
     }
-    let begin=performance.now(),last=-100;
-    function frame(now) {
+    let voice=null, raf=0;
+    function frame() {
       if (!canvas.isConnected) return;
-      requestAnimationFrame(frame);
-      if (now-last<30) return;
-      last=now;
-      const t=(now-begin)/1000;
+      const t=voice?.currentTime || 0;
       c.drawImage(art,0,0,887,443.5);
       turn(can,474,183,tilt(t));
       flowers.forEach(({p,px,py},i)=>{
@@ -79,9 +80,15 @@ window.animateWatering = function (picture) {
         turn(p,px,py,(.048+.011*i)*sin(beat)*(.65+.35*sin(t*2.25-1)));
       });
       rain(t);
+      if (voice && !voice.ended && !voice.error) raf=requestAnimationFrame(frame);
     }
     picture.replaceWith(canvas);
-    frame(begin);
+    frame();
+    resolve({
+      play(audio){ this.stop(); if(!audio || !canvas.isConnected) return; voice=audio; frame(); },
+      stop(){ cancelAnimationFrame(raf); voice=null; }
+    });
   };
   art.src='assets/Images/watering-dry.webp';
+  });
 };

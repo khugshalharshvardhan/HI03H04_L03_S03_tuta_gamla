@@ -510,7 +510,9 @@
         "shuffle": false,
         "reveal_seq": true,
         "image_above_options": true,
-        "hint1_vo": true
+        "hint1_vo": true,
+        "reveal_silent": true,
+        "hint2_read_options": true
       },
       "signals": {
         "on_complete": [
@@ -560,7 +562,9 @@
         "shuffle": false,
         "reveal_seq": true,
         "image_above_options": true,
-        "hint1_vo": true
+        "hint1_vo": true,
+        "reveal_silent": true,
+        "hint2_read_options": true
       },
       "signals": {
         "on_complete": [
@@ -610,7 +614,9 @@
         "shuffle": false,
         "reveal_seq": true,
         "image_above_options": true,
-        "hint1_vo": true
+        "hint1_vo": true,
+        "reveal_silent": true,
+        "hint2_read_options": true
       },
       "signals": {
         "on_complete": [
