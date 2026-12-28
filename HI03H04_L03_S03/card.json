@@ -642,13 +642,28 @@
               1360,
               2180
             ]
+          ],
+          "word_ms": [
+            [
+              1360,
+              1630
+            ],
+            [
+              1740,
+              1950
+            ],
+            [
+              1950,
+              2170
+            ]
           ]
         },
         "headline_hi": "वाह! अब आपकी बारी!",
         "icon": "⭐",
         "step": 3,
         "total_steps": 3,
-        "to_phase": "practice"
+        "to_phase": "practice",
+        "heading_first": true
       }
     },
     {
@@ -709,7 +724,9 @@
               "reveal_seq": true,
               "mastery": true,
               "puzzle": true,
-              "puzzle_image": "puzzle_full"
+              "puzzle_image": "puzzle_full",
+              "reveal_together": true,
+              "hint2_read_options": true
             },
             "signals": {
               "on_complete": [
@@ -764,7 +781,9 @@
               "big_card": {
                 "wide": true,
                 "extra_top": 34
-              }
+              },
+              "reveal_together": true,
+              "hint2_read_options": true
             },
             "signals": {
               "on_complete": [
@@ -819,7 +838,9 @@
               "big_card": {
                 "wide": true,
                 "extra_top": 34
-              }
+              },
+              "reveal_together": true,
+              "hint2_read_options": true
             },
             "signals": {
               "on_complete": [
@@ -885,7 +906,9 @@
               "big_card": {
                 "wide": true,
                 "extra_top": 34
-              }
+              },
+              "reveal_together": true,
+              "hint2_read_options": true
             },
             "signals": {
               "on_complete": []
@@ -938,7 +961,9 @@
               "big_card": {
                 "wide": true,
                 "extra_top": 34
-              }
+              },
+              "reveal_together": true,
+              "hint2_read_options": true
             },
             "signals": {
               "on_complete": [
@@ -993,7 +1018,9 @@
               "big_card": {
                 "wide": true,
                 "extra_top": 34
-              }
+              },
+              "reveal_together": true,
+              "hint2_read_options": true
             },
             "signals": {
               "on_complete": [
