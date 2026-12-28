@@ -5176,8 +5176,12 @@ function mountReadingPractice(host, slide) {
     mode="reading";
     $("audioChip").classList.add("chip-locked");   // BUG_01: while the child reads, the speaker stays blue but takes no tap
     setNavActive(false);
-    // tap -> the voice reads the line at once, words lit in sync with it (no silent pre-highlight pass)
-    narrate();
+    mic.classList.add("p2-rec"); // the mic shows the wave bars while the child reads
+    // reference (Alu Malu Kalu HI02H04): the child reads first - every word lights for a steady WORD_MS,
+    // left to right - then the voice reads the line with the words lit in sync with it
+    const readMs=line.querySelectorAll(".ev-word").length*WORD_MS;
+    stopWords=evWordKaraoke(line,readMs);
+    timer=setTimeout(narrate,readMs+300);
   };
   state.ownsAudio=true;
   // header speaker: before reading it repeats the instruction (page 1's own, else the "tap this button" line);
